@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Reservations | Kalliste Cliff Suites, Santorini</title>
+  <meta name="description" content="Reserve a cave suite or villa at Kalliste Cliff Suites in Oia, Santorini.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  
+  <div id="hdr"></div>
+  <main>
+
+    <section class="phero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></nav>
+        <span class="kicker">Contact &amp; Reservations</span>
+        <h1>Let's plan your stay</h1>
+        <p class="lead">Write to us, call or reserve below — your host will reply within a few hours, every day of the season.</p>
+      </div>
+      <div class="wrap"><div class="phero-img"><img src="assets/img/terrace.jpg" alt="Terrace above the sea"></div></div>
+    </section>
+    <section class="sec" id="book">
+      <div class="wrap">
+        <div class="c-grid" data-tabs data-reveal>
+          <aside class="c-info">
+            <span class="kicker">Reach us</span>
+            <h3>Kalliste Cliff Suites</h3>
+            <div class="c-item"><i class="bi bi-geo-alt"></i><div><small>Address</small><span data-site="address"></span></div></div>
+            <div class="c-item"><i class="bi bi-telephone"></i><div><small>Reservations</small><a href="#" data-site="phone"></a></div></div>
+            <div class="c-item"><i class="bi bi-whatsapp"></i><div><small>WhatsApp</small><a href="#" data-site="whatsapp"></a></div></div>
+            <div class="c-item"><i class="bi bi-envelope"></i><div><small>Email</small><a href="#" data-site="email"></a></div></div>
+            <div class="c-item" style="border:0"><i class="bi bi-clock"></i><div><small>Front desk</small><span>Daily 7:00 – 23:00 · Season April – November</span></div></div>
+          </aside>
+          <div class="c-form">
+            <span id="reserve"></span><span id="inquiry"></span>
+            <div class="ftabs" role="tablist">
+              <button class="is-active" data-tab="reserve" role="tab" aria-selected="true">Reserve</button>
+              <button data-tab="inquiry" role="tab" aria-selected="false">Enquire</button>
+            </div>
+            <div class="is-active" data-pane="reserve" role="tabpanel">
+              <form id="reserveForm" class="kform" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="rIn">Arrival</label><input type="date" class="form-control" id="rIn" required><div class="invalid-feedback">Choose your arrival date.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rOut">Departure</label><input type="date" class="form-control" id="rOut" required><div class="invalid-feedback">Departure must be after arrival.</div></div>
+                  <div class="col-12"><label class="form-label" for="rRoom">Suite or villa</label><select class="form-select" id="rRoom" required></select><div class="invalid-feedback">Please choose a suite.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rAdults">Adults</label><select class="form-select" id="rAdults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select><div class="small text-danger mt-1" data-cap-note role="status"></div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rKids">Children (12+)</label><select class="form-select" id="rKids"><option>0</option><option>1</option><option>2</option></select></div>
+                  <div class="col-12"><label class="form-label">Add to your stay</label>
+                    <div class="row g-2">
+                      <div class="col-sm-4"><label class="extra"><input class="form-check-input" type="checkbox" data-extra="180" data-per="guest"><span>Sunset catamaran<b>€180 / guest</b></span></label></div>
+                      <div class="col-sm-4"><label class="extra"><input class="form-check-input" type="checkbox" data-extra="290"><span>Couples' massage<b>€290</b></span></label></div>
+                      <div class="col-sm-4"><label class="extra"><input class="form-check-input" type="checkbox" data-extra="120"><span>Champagne on arrival<b>€120</b></span></label></div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6"><label class="form-label" for="rName">Full name</label><input class="form-control" id="rName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rEmail">Email</label><input type="email" class="form-control" id="rEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rPhone">Phone</label><input type="tel" class="form-control" id="rPhone" required pattern="[0-9+()\s-]{7,20}" autocomplete="tel"><div class="invalid-feedback">Please enter a valid phone number.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rArr">Arriving by</label><select class="form-select" id="rArr"><option>Air (airport pick-up)</option><option>Ferry (port pick-up)</option><option>Own transport</option></select></div>
+                  <div class="col-12"><label class="form-label" for="rNote">Special requests</label><textarea class="form-control" id="rNote" placeholder="Celebrations, dietary needs, arrival time…"></textarea></div>
+                  <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="rTerms" required><label class="form-check-label" for="rTerms">I accept the booking terms and 21-day free cancellation policy.</label><div class="invalid-feedback">Please accept to continue.</div></div></div>
+                </div>
+                <div class="summary">
+                  <div class="arch"><img data-sum="img" src="assets/img/room-cave-suite.jpg" alt=""></div>
+                  <div>
+                    <h4 class="mb-2" data-sum="room">Caldera Cave Suite</h4>
+                    <div class="row-s"><span>Dates</span><span data-sum="dates">—</span></div>
+                    <div class="row-s"><span>Stay</span><span data-sum="nights">—</span></div>
+                    <div class="row-s"><span>Guests</span><span data-sum="guests">—</span></div>
+                    <div class="row-s"><span>Suite</span><span data-sum="rate">—</span></div>
+                    <div class="row-s"><span>Extras</span><span data-sum="extras">—</span></div>
+                    <div class="row-s"><span>VAT (13%)</span><span data-sum="tax">—</span></div>
+                    <div class="total"><span>Estimated total</span><b data-sum="total">—</b></div>
+                  </div>
+                </div>
+                <button class="btn-k mt-4" type="submit">Request reservation <i class="bi bi-arrow-right"></i></button>
+                <p class="small mt-3 mb-0"><i class="bi bi-shield-check me-1"></i>No payment now — we confirm availability first.</p>
+              </form>
+              <div class="done" data-success="reserve" role="status" aria-live="polite" hidden>
+                <div class="ic"><i class="bi bi-check2"></i></div>
+                <h3>Efcharistó, <span data-out="first"></span>!</h3>
+                <p>Your request is with our reservations team. Reference:</p>
+                <div class="ref" data-out="ref"></div>
+                <p>We'll confirm by email to <strong data-out="email"></strong> within 3 hours.</p>
+                <button class="btn-k line" type="button" data-reset>New request</button>
+              </div>
+            </div>
+            <div data-pane="inquiry" role="tabpanel">
+              <form id="inquiryForm" class="kform" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="iName">Full name</label><input class="form-control" id="iName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="iEmail">Email</label><input type="email" class="form-control" id="iEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-12"><label class="form-label" for="iTopic">Topic</label><select class="form-select" id="iTopic" required><option value="">Select a topic</option><option>Suites &amp; availability</option><option>Weddings &amp; celebrations</option><option>Experiences &amp; tours</option><option>Restaurant reservation</option><option>Something else</option></select><div class="invalid-feedback">Please choose a topic.</div></div>
+                  <div class="col-12"><label class="form-label" for="iMsg">Message</label><textarea class="form-control" id="iMsg" required minlength="10"></textarea><div class="invalid-feedback">Please write at least 10 characters.</div></div>
+                </div>
+                <button class="btn-k mt-4" type="submit">Send message <i class="bi bi-send"></i></button>
+              </form>
+              <div class="done" data-success="inquiry" role="status" aria-live="polite" hidden>
+                <div class="ic"><i class="bi bi-envelope-check"></i></div>
+                <h3>Thank you, <span data-out="first"></span>.</h3>
+                <p>Your host will reply within a few hours.</p>
+                <button class="btn-k line" type="button" data-reset>Send another</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec bg-wash">
+      <div class="wrap row g-5 mx-auto align-items-center">
+        <div class="col-lg-5" data-reveal>
+          <span class="kicker">Finding us</span><h2>On the cliff in Oia</h2>
+          <p>We sit at the quiet northern end of Oia village. Our driver meets you at the airport or port; porters carry your bags along the pedestrian lanes.</p>
+          <ul class="dist mt-3"><li><span>Oia castle sunset point</span><b>4 min walk</b></li><li><span>Ammoudi Bay</span><b>10 min</b></li><li><span>Fira town</span><b>25 min</b></li><li><span>Santorini Airport (JTR)</span><b>30 min</b></li><li><span>Athinios ferry port</span><b>40 min</b></li></ul>
+        </div>
+        <div class="col-lg-7" data-reveal data-delay="1">
+          <div class="map" data-map><img src="assets/img/hero-oia.jpg" alt="" loading="lazy"><div class="ov" data-map-overlay><div class="pin"><i class="bi bi-geo-alt-fill"></i></div><h3>Kalliste Cliff Suites</h3><p class="text-white-50">Oia · Santorini</p><button class="btn-k white" type="button" data-load-map>Load interactive map</button></div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="ftr" data-wash></div>
+  
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

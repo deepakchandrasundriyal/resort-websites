@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve | Halden Alpine Lodge, Zermatt</title>
+  <meta name="description" content="Reserve a suite or private chalet at Halden Alpine Lodge in Zermatt, Switzerland.">
+  <meta name="theme-color" content="#121212">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  
+  <div id="hdr"></div>
+  <main>
+
+    <section class="phero">
+      <div class="txt">
+        <div class="crumb"><a href="index.html">Halden</a> / Reserve</div>
+        <span class="label"><b>(05)</b> Reserve</span>
+        <h1 data-reveal="up"><span class="ln"><span>Reserve</span></span><span class="ln"><span>your stay</span></span></h1>
+        <p class="mb-0" style="max-width:460px">Request dates below and our reservations team will confirm within two hours, 7 am to 10 pm Swiss time.</p>
+      </div>
+      <div class="media"><img src="assets/img/chalet-night.jpg" alt="Lodge lit at night"></div>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div class="c-blocks mb-5" data-reveal>
+          <div><small>Address</small><span data-site="address"></span></div>
+          <div><small>Reservations</small><a href="#" data-site="phone"></a></div>
+          <div><small>Email</small><a href="#" data-site="email"></a></div>
+          <div><small>Seasons</small><span>Dec 4 – Apr 20 · Jun 12 – Sep 27</span></div>
+        </div>
+        <div class="row g-5" data-tabs id="forms">
+          <span id="reserve"></span><span id="inquiry"></span>
+          <div class="col-lg-8">
+            <div class="tabs-h" role="tablist"><button class="is-active" data-tab="reserve" role="tab" aria-selected="true">Reserve</button><button data-tab="inquiry" role="tab" aria-selected="false">Enquire</button></div>
+            <div class="is-active" data-pane="reserve" role="tabpanel">
+              <form id="reserveForm" class="hform" novalidate>
+                <div class="row g-4">
+                  <div class="col-sm-6"><label class="form-label" for="rIn">Arrival</label><input type="date" class="form-control" id="rIn" required><div class="invalid-feedback">Choose an arrival date.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rOut">Departure</label><input type="date" class="form-control" id="rOut" required><div class="invalid-feedback">Departure must follow arrival.</div></div>
+                  <div class="col-12"><label class="form-label" for="rRoom">Suite or chalet</label><select class="form-select" id="rRoom" required></select><div class="invalid-feedback">Please choose accommodation.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rAdults">Adults</label><select class="form-select" id="rAdults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select><div class="small mt-1" style="color:#ff8b6b" data-cap-note role="status"></div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rKids">Children</label><select class="form-select" id="rKids"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+                  <div class="col-12"><label class="form-label">Extras</label><div class="row g-2">
+                    <div class="col-md-4"><label class="opt"><input class="form-check-input" type="checkbox" data-extra="420" data-per="guest"><span>6-day Peak Pass<b>CHF 420 / guest</b></span></label></div>
+                    <div class="col-md-4"><label class="opt"><input class="form-check-input" type="checkbox" data-extra="480"><span>Private chef dinner<b>CHF 480</b></span></label></div>
+                    <div class="col-md-4"><label class="opt"><input class="form-check-input" type="checkbox" data-extra="1900"><span>Helicopter transfer<b>CHF 1’900</b></span></label></div>
+                  </div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rName">Full name</label><input class="form-control" id="rName" required minlength="2" autocomplete="name" placeholder="Your name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rEmail">Email</label><input type="email" class="form-control" id="rEmail" required autocomplete="email" placeholder="you@example.com"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rPhone">Phone</label><input type="tel" class="form-control" id="rPhone" required pattern="[0-9+()\s-]{7,20}" autocomplete="tel" placeholder="+41 …"><div class="invalid-feedback">Please enter a valid phone number.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rLevel">Ski level</label><select class="form-select" id="rLevel"><option>Not skiing</option><option>Beginner</option><option>Intermediate</option><option>Advanced / off-piste</option></select></div>
+                  <div class="col-12"><label class="form-label" for="rNote">Requests</label><textarea class="form-control" id="rNote" placeholder="Dietary needs, celebrations, arrival train…"></textarea></div>
+                  <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="rTerms" required><label class="form-check-label" for="rTerms">I accept the booking terms (free cancellation up to 45 days before arrival).</label><div class="invalid-feedback">Please accept to continue.</div></div></div>
+                  <div class="col-12"><button class="btn-h ember" type="submit">Request reservation <i class="bi bi-arrow-right"></i></button></div>
+                </div>
+              </form>
+              <div class="done-h" data-success="reserve" role="status" aria-live="polite" hidden>
+                <span class="label"><b>✳</b> Request received</span>
+                <h2>Danke, <span data-out="first"></span>.</h2>
+                <p>Your reservation reference is</p>
+                <span class="ref" data-out="ref"></span>
+                <p>We'll confirm availability by email to <strong data-out="email"></strong> within two hours.</p>
+                <button type="button" class="btn-h ghost" data-reset>New request</button>
+              </div>
+            </div>
+            <div data-pane="inquiry" role="tabpanel">
+              <form id="inquiryForm" class="hform" novalidate>
+                <div class="row g-4">
+                  <div class="col-sm-6"><label class="form-label" for="iName">Full name</label><input class="form-control" id="iName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="iEmail">Email</label><input type="email" class="form-control" id="iEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-12"><label class="form-label" for="iTopic">Subject</label><select class="form-select" id="iTopic" required><option value="">Choose a subject</option><option>Availability &amp; rates</option><option>Group or exclusive use</option><option>Guiding &amp; ski school</option><option>Events &amp; weddings</option><option>Other</option></select><div class="invalid-feedback">Please choose a subject.</div></div>
+                  <div class="col-12"><label class="form-label" for="iMsg">Message</label><textarea class="form-control" id="iMsg" required minlength="10"></textarea><div class="invalid-feedback">At least 10 characters, please.</div></div>
+                  <div class="col-12"><button class="btn-h ember" type="submit">Send <i class="bi bi-send"></i></button></div>
+                </div>
+              </form>
+              <div class="done-h" data-success="inquiry" role="status" aria-live="polite" hidden>
+                <span class="label"><b>✳</b> Message sent</span>
+                <h2>Thank you, <span data-out="first"></span>.</h2>
+                <p>Sophie or a member of the team will reply today.</p>
+                <button type="button" class="btn-h ghost" data-reset>Send another</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <aside class="ticket" aria-label="Booking summary">
+              <div class="t-top"><span>Halden pass</span><i class="bi bi-snow2"></i></div>
+              <div class="t-img"><img data-sum="img" src="assets/img/room-black-bed.jpg" alt=""></div>
+              <div class="t-body">
+                <h4 data-sum="room">Matterhorn Suite</h4>
+                <div class="ln-t"><span>Dates</span><span data-sum="dates">—</span></div>
+                <div class="ln-t"><span>Nights</span><span data-sum="nights">—</span></div>
+                <div class="ln-t"><span>Guests</span><span data-sum="guests">—</span></div>
+                <div class="ln-t"><span>Rate</span><span data-sum="rate">—</span></div>
+                <div class="ln-t"><span>Extras</span><span data-sum="extras">—</span></div>
+                <div class="ln-t"><span>VAT 3.8%</span><span data-sum="tax">—</span></div>
+                <div class="tot"><span>Estimated total</span><b data-sum="total">—</b></div>
+                <div class="barcode" aria-hidden="true"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec coal2">
+      <div class="wrap">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <span class="label"><b>(02)</b> Getting here</span>
+            <h2 data-reveal="up"><span class="ln"><span>Car-free</span></span><span class="ln"><span>Zermatt</span></span></h2>
+            <p>Zermatt is car-free. Drive or take the train to Täsch, then the 12-minute shuttle train to Zermatt — our electric car meets you at the station.</p>
+            <table class="tbl mt-3"><tbody><tr><td>Zürich Airport</td><td>Train via Visp</td><td>3 h 15</td></tr><tr><td>Geneva Airport</td><td>Train via Visp</td><td>3 h 40</td></tr><tr><td>Milan Malpensa</td><td>Private car to Täsch</td><td>3 h</td></tr><tr><td>Sion Airport</td><td>Helicopter</td><td>20 min</td></tr></tbody></table>
+          </div>
+          <div class="col-lg-7"><div class="map-h" data-map><img src="assets/img/summer-valley.jpg" alt="" loading="lazy"><div class="ov" data-map-overlay><span class="label"><b>46.02° N</b> 7.75° E</span><h3>Halden Alpine Lodge</h3><button class="btn-h align-self-start" type="button" data-load-map>Load map</button></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap row g-5 mx-auto">
+        <div class="col-lg-4"><span class="label"><b>(03)</b> FAQ</span><h2>Good to know</h2></div>
+        <div class="col-lg-8">
+          <div class="accordion acc-h" id="fq">
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1" aria-expanded="true">When is the best snow?</button></h3><div id="q1" class="accordion-collapse collapse show" data-bs-parent="#fq"><div class="accordion-body">Mid-January to late March offers the most reliable snow and longest days. Glacier skiing runs all year above 3,800 m.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2" aria-expanded="false">Can you rent ski equipment?</button></h3><div id="q2" class="accordion-collapse collapse" data-bs-parent="#fq"><div class="accordion-body">Yes — our partner rental shop fits premium skis and boots in your suite on arrival day.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3" aria-expanded="false">Are dogs allowed?</button></h3><div id="q3" class="accordion-collapse collapse" data-bs-parent="#fq"><div class="accordion-body">Well-behaved dogs are welcome in the private chalets for CHF 40 per night.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4" aria-expanded="false">What is the cancellation policy?</button></h3><div id="q4" class="accordion-collapse collapse" data-bs-parent="#fq"><div class="accordion-body">Free cancellation up to 45 days before arrival in winter and 21 days in summer. Within that window, 50% of the stay is charged.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="ftr"></div>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

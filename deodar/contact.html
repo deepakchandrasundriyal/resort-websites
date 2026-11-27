@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Booking | Deodar Ridge, Naggar</title>
+  <meta name="description" content="Book a room or cottage at Deodar Ridge in Naggar, Kullu Valley, Himachal Pradesh.">
+  <meta name="theme-color" content="#2c3e4c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  
+  <div id="hdr"></div>
+  <main>
+
+    <section class="ridge sm" data-ridge>
+      <div class="ridge-txt"><div class="wrap">
+        <div class="crumb"><a href="index.html">Home</a> · Contact</div>
+        <span class="eyb"><svg viewBox="0 0 26 14" aria-hidden="true"><path d="M0 14 7 3l4 6 3-4 12 9Z" fill="currentColor"/></svg>Contact &amp; booking</span>
+        <h1 data-reveal>Write to us from <em>the plains</em></h1>
+        <p class="mb-0">Book your stay or send a question — we reply within a few hours, 8 am to 9 pm.</p>
+      </div></div>
+    </section>
+    <section class="sec pb-4">
+      <div class="wrap"><div class="row g-3">
+        <div class="col-6 col-lg-3" data-reveal><div class="ci"><div class="ic"><i class="bi bi-telephone"></i></div><h4>Call</h4><p><a href="#" data-site="phone"></a></p></div></div>
+        <div class="col-6 col-lg-3" data-reveal data-delay="1"><div class="ci"><div class="ic"><i class="bi bi-whatsapp"></i></div><h4>WhatsApp</h4><p><a href="#" data-site="whatsapp"></a></p></div></div>
+        <div class="col-6 col-lg-3" data-reveal data-delay="2"><div class="ci"><div class="ic"><i class="bi bi-envelope"></i></div><h4>Email</h4><p><a href="#" data-site="email"></a></p></div></div>
+        <div class="col-6 col-lg-3" data-reveal data-delay="3"><div class="ci"><div class="ic"><i class="bi bi-geo-alt"></i></div><h4>Find us</h4><p>Naggar, Kullu<br>Himachal Pradesh</p></div></div>
+      </div></div>
+    </section>
+
+    <section class="sec pt-4" id="book">
+      <div class="wrap">
+        <div class="row g-5" data-tabs>
+          <span id="reserve"></span><span id="inquiry"></span>
+          <div class="col-lg-8">
+            <div class="ftabs" role="tablist"><button class="is-active" data-tab="reserve" role="tab" aria-selected="true">Book a stay</button><button data-tab="inquiry" role="tab" aria-selected="false">Ask a question</button></div>
+            <div class="is-active" data-pane="reserve" role="tabpanel">
+              <form id="reserveForm" class="dform" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="rIn">Check in</label><input type="date" class="form-control" id="rIn" required><div class="invalid-feedback">Choose your arrival date.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rOut">Check out</label><input type="date" class="form-control" id="rOut" required><div class="invalid-feedback">Check-out must be after check-in.</div></div>
+                  <div class="col-12"><label class="form-label" for="rRoom">Room</label><select class="form-select" id="rRoom" required></select><div class="invalid-feedback">Please choose a room.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rAdults">Adults</label><select class="form-select" id="rAdults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select><div class="small text-danger mt-1" data-cap-note role="status"></div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rKids">Children</label><select class="form-select" id="rKids"><option>0</option><option>1</option><option>2</option><option>3</option></select></div>
+                  <div class="col-12"><label class="form-label">Add to your trip</label><div class="row g-2">
+                    <div class="col-md-6"><label class="xtra"><span class="ic"><i class="bi bi-signpost-2"></i></span><span>Chanderkhani Pass trek<small>₹4,500 per guest</small></span><input class="form-check-input" type="checkbox" data-extra="4500" data-per="guest"></label></div>
+                    <div class="col-md-6"><label class="xtra"><span class="ic"><i class="bi bi-airplane"></i></span><span>Bhuntar airport pick-up<small>₹2,200 per car</small></span><input class="form-check-input" type="checkbox" data-extra="2200"></label></div>
+                    <div class="col-md-6"><label class="xtra"><span class="ic"><i class="bi bi-fire"></i></span><span>Bonfire &amp; barbecue night<small>₹3,500</small></span><input class="form-check-input" type="checkbox" data-extra="3500"></label></div>
+                    <div class="col-md-6"><label class="xtra"><span class="ic"><i class="bi bi-snow"></i></span><span>Solang snow-day car<small>₹5,500 per car</small></span><input class="form-check-input" type="checkbox" data-extra="5500"></label></div>
+                  </div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rName">Full name</label><input class="form-control" id="rName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rEmail">Email</label><input type="email" class="form-control" id="rEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rPhone">Mobile</label><input type="tel" class="form-control" id="rPhone" required pattern="[0-9+()\s-]{7,20}" autocomplete="tel" placeholder="+91"><div class="invalid-feedback">Please enter a valid mobile number.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rHow">Arriving by</label><select class="form-select" id="rHow"><option>Own car</option><option>Volvo bus to Manali / Patlikuhl</option><option>Flight to Bhuntar (Kullu)</option><option>Flight to Chandigarh + taxi</option></select></div>
+                  <div class="col-12"><label class="form-label" for="rNote">Anything else?</label><textarea class="form-control" id="rNote" placeholder="Celebrations, dietary needs, workation, trek fitness…"></textarea></div>
+                  <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="rTerms" required><label class="form-check-label" for="rTerms">I agree to the booking terms and cancellation policy.</label><div class="invalid-feedback">Please accept to continue.</div></div></div>
+                  <div class="col-12"><button class="btn-d" type="submit">Request booking <i class="bi bi-arrow-right"></i></button></div>
+                </div>
+              </form>
+              <div class="thanks" data-success="reserve" role="status" aria-live="polite" hidden>
+                <div class="pm"><i class="bi bi-envelope-check"></i></div>
+                <h3>Thank you, <span data-out="first"></span>!</h3>
+                <p>Your postcard has reached the mountains. Reference:</p>
+                <div class="ref" data-out="ref"></div>
+                <p>We'll confirm by email to <strong data-out="email"></strong> within 3 hours.</p>
+                <button class="btn-d line" type="button" data-reset>New request</button>
+              </div>
+            </div>
+            <div data-pane="inquiry" role="tabpanel">
+              <form id="inquiryForm" class="dform" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="iName">Name</label><input class="form-control" id="iName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="iEmail">Email</label><input type="email" class="form-control" id="iEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-12"><label class="form-label" for="iTopic">Topic</label><select class="form-select" id="iTopic" required><option value="">Choose a topic</option><option>Rooms &amp; availability</option><option>Treks &amp; guides</option><option>Workation / long stay</option><option>Group or family event</option><option>Other</option></select><div class="invalid-feedback">Please choose a topic.</div></div>
+                  <div class="col-12"><label class="form-label" for="iMsg">Message</label><textarea class="form-control" id="iMsg" required minlength="10"></textarea><div class="invalid-feedback">At least 10 characters, please.</div></div>
+                  <div class="col-12"><button class="btn-d green" type="submit">Send message <i class="bi bi-send"></i></button></div>
+                </div>
+              </form>
+              <div class="thanks" data-success="inquiry" role="status" aria-live="polite" hidden>
+                <div class="pm"><i class="bi bi-chat-heart"></i></div><h3>Thanks, <span data-out="first"></span>.</h3><p>We'll reply today.</p>
+                <button class="btn-d line" type="button" data-reset>Send another</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <aside class="postcard" aria-label="Booking summary">
+              <div class="top"><div><span class="eyb" style="margin-bottom:4px"><svg viewBox="0 0 26 14" aria-hidden="true"><path d="M0 14 7 3l4 6 3-4 12 9Z" fill="currentColor"/></svg>Your stay</span><h4 data-sum="room">Apple Orchard Room</h4></div><div class="stampx"><img src="assets/img/thumbs/hero-peaks.jpg" alt=""></div></div>
+              <div class="im"><img data-sum="img" src="assets/img/rustic-bedroom.jpg" alt=""></div>
+              <div class="r"><span>Dates</span><span data-sum="dates">—</span></div>
+              <div class="r"><span>Nights</span><span data-sum="nights">—</span></div>
+              <div class="r"><span>Guests</span><span data-sum="guests">—</span></div>
+              <div class="r"><span>Room</span><span data-sum="rate">—</span></div>
+              <div class="r"><span>Extras</span><span data-sum="extras">—</span></div>
+              <div class="r"><span>GST (18%)</span><span data-sum="tax">—</span></div>
+              <div class="t"><span>Estimated total</span><b data-sum="total">—</b></div>
+              <p class="small mt-2 mb-0" style="color:var(--muted)"><i class="bi bi-shield-check me-1"></i>No payment now — we confirm first.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec mist">
+      <div class="wrap row g-5 mx-auto align-items-center">
+        <div class="col-lg-5" data-reveal><span class="eyb"><svg viewBox="0 0 26 14" aria-hidden="true"><path d="M0 14 7 3l4 6 3-4 12 9Z" fill="currentColor"/></svg>Getting here</span><h2>The road to Naggar</h2><p>Naggar sits on the quiet left bank of the Beas, between Kullu and Manali. Overnight Volvo buses from Delhi stop at Patlikuhl, 6 km away — we'll pick you up.</p>
+          <ul class="dist mt-3"><li><span>Patlikuhl bus stop</span><b>6 km · 15 min</b></li><li><span>Manali</span><b>21 km · 45 min</b></li><li><span>Bhuntar (Kullu) airport</span><b>32 km · 1 hr</b></li><li><span>Chandigarh</span><b>≈290 km · 8 hrs</b></li><li><span>New Delhi</span><b>≈530 km · 12 hrs</b></li></ul>
+        </div>
+        <div class="col-lg-7" data-reveal data-delay="1"><div class="mapd" data-map><img src="assets/img/hill-village.jpg" alt="" loading="lazy"><div class="ov" data-map-overlay><h4 class="mb-1">Deodar Ridge</h4><p class="small">Naggar · Kullu Valley · 1,830 m</p><button class="btn-d green" style="min-height:44px" type="button" data-load-map><i class="bi bi-map"></i> Load map</button></div></div></div>
+      </div>
+    </section>
+
+  </main>
+  <div id="ftr" data-bg="#eef2f1"></div>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

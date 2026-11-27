@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book | Ramganga Wilds, Jim Corbett</title>
+  <meta name="description" content="Book a jungle cottage, river tent or villa with safaris at Ramganga Wilds, Jim Corbett.">
+  <meta name="theme-color" content="#14170f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Karla:wght@400;500;600&family=Courier+Prime&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact" class="paper-tex">
+  
+  <div id="hdr"></div>
+  <main>
+
+    <section class="vf sm">
+      <img src="assets/img/jeep-grass.jpg" alt="">
+      <div class="frame" aria-hidden="true"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+          <span class="t tl"><span class="rec"></span>REC · CAM 01 · GATE</span><span class="t tr" data-clock></span>
+          <span class="t bl">29.53° N · 78.77° E</span><span class="t br">ISO 3200 · 1/500 · 400mm</span><span class="cross"></span></div>
+      <div class="vf-txt"><div class="wrap">
+        <div class="crumb"><a href="index.html">Home</a> / Book</div>
+        <span class="note">Reservations</span>
+        <h1 data-reveal>Book your safari stay</h1>
+        <p class="lead mb-0">Reserve below or ask our naturalists anything — we reply within a few hours, 7 am to 10 pm.</p>
+      </div></div>
+    </section>
+    <section class="sec pb-4">
+      <div class="wrap"><div class="row g-3">
+        <div class="col-6 col-lg-3" data-reveal><div class="c-card"><i class="bi bi-telephone"></i><h4>Call</h4><p><a href="#" data-site="phone"></a></p></div></div>
+        <div class="col-6 col-lg-3" data-reveal data-delay="1"><div class="c-card"><i class="bi bi-whatsapp"></i><h4>WhatsApp</h4><p><a href="#" data-site="whatsapp"></a></p></div></div>
+        <div class="col-6 col-lg-3" data-reveal data-delay="2"><div class="c-card"><i class="bi bi-envelope-paper"></i><h4>Email</h4><p><a href="#" data-site="email" style="word-break:break-all"></a></p></div></div>
+        <div class="col-6 col-lg-3" data-reveal data-delay="3"><div class="c-card"><i class="bi bi-geo-alt"></i><h4>Lodge</h4><p>Dhikuli, Ramnagar<br>Uttarakhand</p></div></div>
+      </div></div>
+    </section>
+
+    <section class="sec pt-4" id="book">
+      <div class="wrap">
+        <div class="row g-5" data-tabs>
+          <span id="reserve"></span><span id="inquiry"></span>
+          <div class="col-lg-8">
+            <div class="ftabs" role="tablist"><button class="is-active" data-tab="reserve" role="tab" aria-selected="true"><i class="bi bi-calendar-check me-2"></i>Reserve</button><button data-tab="inquiry" role="tab" aria-selected="false"><i class="bi bi-chat-left-text me-2"></i>Ask a naturalist</button></div>
+            <div class="is-active" data-pane="reserve" role="tabpanel">
+              <form id="reserveForm" class="rform" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="rIn">Arrive</label><input type="date" class="form-control" id="rIn" required><div class="invalid-feedback">Choose your arrival date.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rOut">Depart</label><input type="date" class="form-control" id="rOut" required><div class="invalid-feedback">Departure must be after arrival.</div></div>
+                  <div class="col-12"><label class="form-label" for="rRoom">Stay</label><select class="form-select" id="rRoom" required></select><div class="invalid-feedback">Please choose a stay.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rAdults">Adults</label><select class="form-select" id="rAdults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select><div class="small text-danger mt-1" data-cap-note role="status"></div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rKids">Children</label><select class="form-select" id="rKids"><option>0</option><option>1</option><option>2</option><option>3</option></select></div>
+                  <div class="col-12"><label class="form-label">Add safaris &amp; extras</label><div class="row g-2">
+                    <div class="col-md-6"><label class="addon"><input class="form-check-input" type="checkbox" data-extra="13000"><span>2 jeep safaris (morning + evening)<b>₹13,000 · up to 6 guests</b></span></label></div>
+                    <div class="col-md-6"><label class="addon"><input class="form-check-input" type="checkbox" data-extra="2200" data-per="guest"><span>Dhikala canter safari<b>₹2,200 per guest</b></span></label></div>
+                    <div class="col-md-6"><label class="addon"><input class="form-check-input" type="checkbox" data-extra="3500" data-per="night"><span>Private naturalist<b>₹3,500 per day</b></span></label></div>
+                    <div class="col-md-6"><label class="addon"><input class="form-check-input" type="checkbox" data-extra="9500"><span>Delhi car transfer (one way)<b>₹9,500 per car</b></span></label></div>
+                  </div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rName">Full name</label><input class="form-control" id="rName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rEmail">Email</label><input type="email" class="form-control" id="rEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rPhone">Mobile</label><input type="tel" class="form-control" id="rPhone" required pattern="[0-9+()\s-]{7,20}" autocomplete="tel" placeholder="+91"><div class="invalid-feedback">Please enter a valid mobile number.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rId">ID for park permit</label><select class="form-select" id="rId"><option>Aadhaar</option><option>Passport (foreign nationals)</option><option>Driving licence</option><option>Voter ID</option></select></div>
+                  <div class="col-12"><label class="form-label" for="rNote">Interests &amp; requests</label><textarea class="form-control" id="rNote" placeholder="Big cats, birding, photography, dietary needs, arrival train…"></textarea></div>
+                  <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="rTerms" required><label class="form-check-label" for="rTerms">I agree to the booking terms and park rules.</label><div class="invalid-feedback">Please accept to continue.</div></div></div>
+                  <div class="col-12"><button class="btn-r" type="submit">Request booking <i class="bi bi-arrow-right"></i></button></div>
+                </div>
+              </form>
+              <div class="done" data-success="reserve" role="status" aria-live="polite" hidden>
+                <div class="stamp-big"><div><b>OK</b><small>RECEIVED</small></div></div>
+                <h3>Dhanyavaad, <span data-out="first"></span>!</h3>
+                <p>Your booking request reference is</p>
+                <div class="ref" data-out="ref"></div>
+                <p>We'll confirm availability and safari permits by email to <strong data-out="email"></strong> within 4 hours.</p>
+                <button class="btn-r ink" type="button" data-reset>New request</button>
+              </div>
+            </div>
+            <div data-pane="inquiry" role="tabpanel">
+              <form id="inquiryForm" class="rform" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="iName">Name</label><input class="form-control" id="iName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="iEmail">Email</label><input type="email" class="form-control" id="iEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-12"><label class="form-label" for="iTopic">Topic</label><select class="form-select" id="iTopic" required><option value="">Choose a topic</option><option>Safari permits &amp; zones</option><option>Group or school trip</option><option>Photography tour</option><option>Corporate offsite</option><option>Other</option></select><div class="invalid-feedback">Please choose a topic.</div></div>
+                  <div class="col-12"><label class="form-label" for="iMsg">Message</label><textarea class="form-control" id="iMsg" required minlength="10"></textarea><div class="invalid-feedback">At least 10 characters, please.</div></div>
+                  <div class="col-12"><button class="btn-r" type="submit">Send <i class="bi bi-send"></i></button></div>
+                </div>
+              </form>
+              <div class="done" data-success="inquiry" role="status" aria-live="polite" hidden>
+                <h3>Thanks, <span data-out="first"></span>.</h3><p>A naturalist will reply today.</p>
+                <button class="btn-r ink" type="button" data-reset>Send another</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <aside class="permit-card" aria-label="Booking summary">
+              <div class="hd">Stay permit<small>RGW · DRAFT</small></div>
+              <div class="im"><img data-sum="img" src="assets/img/cabins.jpg" alt=""></div>
+              <div class="bd">
+                <div class="ok-stamp">Full<br>board<br>incl.</div>
+                <h4 data-sum="room">Sal Forest Cottage</h4>
+                <div class="ln"><span>Dates</span><span data-sum="dates">—</span></div>
+                <div class="ln"><span>Nights</span><span data-sum="nights">—</span></div>
+                <div class="ln"><span>Guests</span><span data-sum="guests">—</span></div>
+                <div class="ln"><span>Stay</span><span data-sum="rate">—</span></div>
+                <div class="ln"><span>Safaris &amp; extras</span><span data-sum="extras">—</span></div>
+                <div class="ln"><span>GST 18%</span><span data-sum="tax">—</span></div>
+                <div class="tot"><span>Estimated total</span><b data-sum="total">—</b></div>
+                <p class="hand small mt-2 mb-0">No payment now — we confirm first.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec paper2">
+      <div class="wrap row g-5 mx-auto align-items-center">
+        <div class="col-lg-5" data-reveal>
+          <span class="note">Getting here</span><h2>Finding the lodge</h2>
+          <p>We're on the Ramnagar–Ranikhet road in Dhikuli, 12 km from Ramnagar town. Free pick-up from Ramnagar railway station.</p>
+          <ul class="route mt-3"><li><span>Ramnagar railway station</span><b>12 km · 20 min</b></li><li><span>Pantnagar airport</span><b>85 km · 2 hrs</b></li><li><span>New Delhi</span><b>260 km · 6 hrs</b></li><li><span>Nainital</span><b>65 km · 2 hrs</b></li></ul>
+        </div>
+        <div class="col-lg-7" data-reveal data-delay="1"><div class="mapbox" data-map><img src="assets/img/resort-hills.jpg" alt="" loading="lazy"><div class="ov" data-map-overlay><span class="stamp" style="margin-bottom:14px;background:rgba(20,23,15,.6)">RW</span><h3>Ramganga Wilds</h3><p class="hand" style="color:var(--khaki)">29.53° N · 78.77° E</p><button class="btn-r" type="button" data-load-map>Load map</button></div></div></div>
+      </div>
+    </section>
+
+  </main>
+  <div id="ftr"></div>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

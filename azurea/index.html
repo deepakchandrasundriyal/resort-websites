@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Azurea Atoll Resort | Luxury Overwater Villas in the Maldives</title>
+  <meta name="description" content="Azurea Atoll Resort — 42 beach and overwater villas on a private island in Baa Atoll, Maldives. House reef, overwater spa and floating breakfasts.">
+  <meta name="theme-color" content="#14b1ad">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <div class="loader" data-loader aria-hidden="true"><div class="text-center"><div class="drop"></div><span>AZUREA</span></div></div>
+  <div id="hdr"></div>
+  <main>
+
+    <section class="hero">
+      <div class="hero-card" data-slideshow data-interval="6000">
+        <div class="s" data-slide><img src="assets/img/hero-villas.jpg" alt="Overwater villas curving across a turquoise lagoon"></div>
+        <div class="s" data-slide><img src="assets/img/hero-lagoon.jpg" alt="Overwater restaurant on a crystal-clear lagoon" loading="lazy"></div>
+        <div class="s" data-slide><img src="assets/img/sandbank.jpg" alt="White sandbank surrounded by shallow reef" loading="lazy"></div>
+        <div class="hero-dots"><button data-slide-dot aria-label="Slide 1"></button><button data-slide-dot aria-label="Slide 2"></button><button data-slide-dot aria-label="Slide 3"></button></div>
+        <div class="hero-txt" data-reveal>
+          <span class="tag"><i class="bi bi-geo-alt"></i>Baa Atoll · UNESCO Biosphere Reserve</span>
+          <h1>Live on the <b>lagoon</b></h1>
+          <p>Forty-two beach and overwater villas on a private coral island — where breakfast floats, turtles visit and the only schedule is the tide.</p>
+          <div class="d-flex gap-2 justify-content-center flex-wrap"><a href="accommodation.html" class="btn-a">Explore villas <span class="ic"><i class="bi bi-arrow-up-right"></i></span></a><a href="experiences.html" class="btn-a glass">Island experiences</a></div>
+        </div>
+        <form class="glass-book" data-quick-book aria-label="Check availability">
+          <div class="f"><label for="qi">Check in</label><input id="qi" type="date" name="checkin" required></div>
+          <div class="f"><label for="qo">Check out</label><input id="qo" type="date" name="checkout" required></div>
+          <div class="f"><label for="qg">Guests</label><select id="qg" name="guests"><option value="1">1 adult</option><option value="2" selected>2 adults</option><option value="3">3 adults</option><option value="4">4 adults</option><option value="6">6 adults</option><option value="8">8 adults</option></select></div>
+          <div class="f"><label for="qr">Villa</label><select id="qr" name="room"><option value="">Any villa</option></select></div>
+          <button class="btn-a coral" type="submit"><i class="bi bi-search"></i> Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="title" data-reveal><span class="tag"><i class="bi bi-brightness-high"></i>Welcome to Azurea</span><h2>A little island with <b>a lot of ocean</b></h2><p>Barefoot from the moment the seaplane lands. Here's what makes Azurea different.</p></div>
+        <div class="bento">
+          <div class="bt img w2 h2" data-reveal><img src="assets/img/aerial-villas.jpg" alt="Aerial view of overwater villas" loading="lazy"><span class="lbl">28 overwater villas</span></div>
+          <div class="bt dark" data-reveal data-delay="1"><div class="ic"><i class="bi bi-airplane"></i></div><h4>35 min by seaplane</h4><p class="mb-0">Scenic flight from Malé over a hundred atolls.</p></div>
+          <div class="bt lag" data-reveal data-delay="2"><span class="small">House reef</span><div class="big"><span data-count="250">250</span>+</div><p class="mb-0">Reef fish species</p></div>
+          <div class="bt img" data-reveal data-delay="2"><img src="assets/img/thumbs/floating-breakfast.jpg" alt="Floating breakfast in a private pool" loading="lazy"><span class="lbl">Floating breakfast</span></div>
+          <div class="bt" data-reveal data-delay="3"><div class="ic"><i class="bi bi-recycle"></i></div><h4>Plastic-free island</h4><p class="mb-0">Solar power &amp; our own water bottling.</p></div>
+          <div class="bt img w2" data-reveal data-delay="1"><img src="assets/img/turtle.jpg" alt="Green sea turtle swimming" loading="lazy"><span class="lbl">Turtles on the house reef</span></div>
+          <div class="bt coralbg" data-reveal data-delay="2"><div class="ic" style="color:var(--coral)"><i class="bi bi-heart"></i></div><h4>Kids stay free</h4><p class="mb-0">Under 12s, in Beach Villas &amp; Residences.</p></div>
+          <div class="bt img" data-reveal data-delay="3"><img src="assets/img/thumbs/spa-stones.jpg" alt="Hot stone massage" loading="lazy"><span class="lbl">Overwater spa</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec foam pb-5" data-scroller>
+      <div class="wrap">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div class="title l mb-0" data-reveal><span class="tag"><i class="bi bi-water"></i>Villas</span><h2>Choose your <b>view</b></h2></div>
+          <div class="d-flex gap-2"><button class="round-btn" data-prev aria-label="Previous villas"><i class="bi bi-arrow-left"></i></button><button class="round-btn" data-next aria-label="Next villas"><i class="bi bi-arrow-right"></i></button></div>
+        </div>
+        <div class="hs" data-track data-reveal>
+          <div><article class="villa" id="beach-villa">
+              <div class="m"><img src="assets/img/room-boho.jpg" alt="Beach Villa" loading="lazy"><span class="chip-t">Beach</span><span class="chip-p">$1,150<span class="fw-light"> /night</span></span></div>
+              <div class="b">
+                <h3><a href="room-beach-villa.html" class="rdp-tl">Beach Villa</a></h3>
+                <div class="facts"><span><i class="bi bi-arrows-angle-expand"></i>120 m²</span><span><i class="bi bi-people"></i>3 guests</span><span><i class="bi bi-eye"></i>Private beach</span></div>
+                <p>Steps from the sand with an open-air bathroom, garden shower and a daybed under the palms.</p>
+                <div class="ft"><span class="price">$1,150 <small>/ night</small></span><span class="d-flex flex-wrap gap-2"><a href="room-beach-villa.html" class="btn-a soft sm">Details</a><a href="contact.html#reserve" class="btn-a sm" data-room-link="beach-villa">Reserve</a></span></div>
+                
+              </div>
+            </article></div>
+          <div><article class="villa" id="sunset-pool-villa">
+              <div class="m"><img src="assets/img/deck-pool.jpg" alt="Sunset Beach Pool Villa" loading="lazy"><span class="chip-t">Beach</span><span class="chip-p">$1,680<span class="fw-light"> /night</span></span></div>
+              <div class="b">
+                <h3><a href="room-sunset-pool-villa.html" class="rdp-tl">Sunset Beach Pool Villa</a></h3>
+                <div class="facts"><span><i class="bi bi-arrows-angle-expand"></i>180 m²</span><span><i class="bi bi-people"></i>4 guests</span><span><i class="bi bi-eye"></i>Pool & sunset</span></div>
+                <p>A west-facing villa with a 10-metre pool, sun deck and the island's best sunset views.</p>
+                <div class="ft"><span class="price">$1,680 <small>/ night</small></span><span class="d-flex flex-wrap gap-2"><a href="room-sunset-pool-villa.html" class="btn-a soft sm">Details</a><a href="contact.html#reserve" class="btn-a sm" data-room-link="sunset-pool-villa">Reserve</a></span></div>
+                
+              </div>
+            </article></div>
+          <div><article class="villa" id="lagoon-water-villa">
+              <div class="m"><img src="assets/img/bungalows.jpg" alt="Lagoon Water Villa" loading="lazy"><span class="chip-t">Overwater</span><span class="chip-p">$1,890<span class="fw-light"> /night</span></span></div>
+              <div class="b">
+                <h3><a href="room-lagoon-water-villa.html" class="rdp-tl">Lagoon Water Villa</a></h3>
+                <div class="facts"><span><i class="bi bi-arrows-angle-expand"></i>140 m²</span><span><i class="bi bi-people"></i>2 guests</span><span><i class="bi bi-eye"></i>Lagoon</span></div>
+                <p>Suspended over the turquoise lagoon with glass floor panels and ladder steps into the sea.</p>
+                <div class="ft"><span class="price">$1,890 <small>/ night</small></span><span class="d-flex flex-wrap gap-2"><a href="room-lagoon-water-villa.html" class="btn-a soft sm">Details</a><a href="contact.html#reserve" class="btn-a sm" data-room-link="lagoon-water-villa">Reserve</a></span></div>
+                
+              </div>
+            </article></div>
+          <div><article class="villa" id="overwater-pool-villa">
+              <div class="m"><img src="assets/img/aerial-villas.jpg" alt="Overwater Pool Villa" loading="lazy"><span class="chip-t">Overwater</span><span class="chip-p">$2,450<span class="fw-light"> /night</span></span></div>
+              <div class="b">
+                <h3><a href="room-overwater-pool-villa.html" class="rdp-tl">Overwater Pool Villa</a></h3>
+                <div class="facts"><span><i class="bi bi-arrows-angle-expand"></i>210 m²</span><span><i class="bi bi-people"></i>3 guests</span><span><i class="bi bi-eye"></i>Ocean</span></div>
+                <p>Our signature villa: an infinity pool above the ocean, two decks and a slide into the lagoon.</p>
+                <div class="ft"><span class="price">$2,450 <small>/ night</small></span><span class="d-flex flex-wrap gap-2"><a href="room-overwater-pool-villa.html" class="btn-a soft sm">Details</a><a href="contact.html#reserve" class="btn-a sm" data-room-link="overwater-pool-villa">Reserve</a></span></div>
+                
+              </div>
+            </article></div>
+          <div><article class="villa" id="ocean-residence">
+              <div class="m"><img src="assets/img/room-living.jpg" alt="Two-Bedroom Ocean Residence" loading="lazy"><span class="chip-t">Residence</span><span class="chip-p">$4,900<span class="fw-light"> /night</span></span></div>
+              <div class="b">
+                <h3><a href="room-ocean-residence.html" class="rdp-tl">Two-Bedroom Ocean Residence</a></h3>
+                <div class="facts"><span><i class="bi bi-arrows-angle-expand"></i>380 m²</span><span><i class="bi bi-people"></i>6 guests</span><span><i class="bi bi-eye"></i>Ocean</span></div>
+                <p>Two bedroom pavilions, a 15-metre pool and a living sala for families and friends.</p>
+                <div class="ft"><span class="price">$4,900 <small>/ night</small></span><span class="d-flex flex-wrap gap-2"><a href="room-ocean-residence.html" class="btn-a soft sm">Details</a><a href="contact.html#reserve" class="btn-a sm" data-room-link="ocean-residence">Reserve</a></span></div>
+                
+              </div>
+            </article></div>
+          <div><article class="villa" id="azurea-reserve">
+              <div class="m"><img src="assets/img/jetty-island.jpg" alt="The Azurea Reserve" loading="lazy"><span class="chip-t">Residence</span><span class="chip-p">$11,500<span class="fw-light"> /night</span></span></div>
+              <div class="b">
+                <h3><a href="room-azurea-reserve.html" class="rdp-tl">The Azurea Reserve</a></h3>
+                <div class="facts"><span><i class="bi bi-arrows-angle-expand"></i>900 m²</span><span><i class="bi bi-people"></i>8 guests</span><span><i class="bi bi-eye"></i>360° ocean</span></div>
+                <p>The island's private tip: four bedrooms, a spa sala, private jetty, yacht and dedicated team.</p>
+                <div class="ft"><span class="price">$11,500 <small>/ night</small></span><span class="d-flex flex-wrap gap-2"><a href="room-azurea-reserve.html" class="btn-a soft sm">Details</a><a href="contact.html#reserve" class="btn-a sm" data-room-link="azurea-reserve">Reserve</a></span></div>
+                
+              </div>
+            </article></div>
+        </div>
+        <div class="prog"><span data-progress></span></div>
+      </div>
+    </section>
+    <div data-wave="#063b4c" data-bg="#effaf9" data-anim></div>
+
+    <section class="sec oceanbg under">
+      <div class="bubbles" aria-hidden="true"></div>
+      <div class="wrap position-relative">
+        <div class="row g-5 align-items-center mb-5">
+          <div class="col-lg-6" data-reveal><span class="tag"><i class="bi bi-droplet"></i>Below the surface</span><h2>Our neighbours have <b style="color:var(--aqua)">fins</b></h2></div>
+          <div class="col-lg-6" data-reveal data-delay="1"><p class="mb-0">Azurea sits beside Hanifaru Bay, famous for its manta ray gatherings from June to November. Our marine biologists lead daily snorkels, reef talks and coral-planting sessions — so you leave knowing the reef by name.</p></div>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-lg-3" data-reveal data-delay="1"><a href="experiences.html#ocean" class="reef-card"><img src="assets/img/thumbs/turtle.jpg" alt="Sea turtle" loading="lazy"><div class="b"><small>Daily · 9 am</small><h4>Turtle snorkel</h4></div></a></div>
+          <div class="col-6 col-lg-3" data-reveal data-delay="2"><a href="experiences.html#ocean" class="reef-card"><img src="assets/img/thumbs/fish-school.jpg" alt="School of fish" loading="lazy"><div class="b"><small>PADI 5-star</small><h4>Scuba diving</h4></div></a></div>
+          <div class="col-6 col-lg-3" data-reveal data-delay="3"><a href="experiences.html#ocean" class="reef-card"><img src="assets/img/thumbs/coral.jpg" alt="Colourful coral reef" loading="lazy"><div class="b"><small>Adopt a frame</small><h4>Coral planting</h4></div></a></div>
+          <div class="col-6 col-lg-3" data-reveal data-delay="4"><a href="experiences.html#ocean" class="reef-card"><img src="assets/img/thumbs/reef-rays.jpg" alt="Sunlight over the reef" loading="lazy"><div class="b"><small>Jun – Nov</small><h4>Manta season</h4></div></a></div>
+        </div>
+      </div>
+    </section>
+    <div data-wave="#063b4c" data-bg="#ffffff" data-flip></div>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="split">
+          <div class="stack-img" data-reveal>
+            <div class="a"><img src="assets/img/floating-breakfast.jpg" alt="Floating breakfast tray in a pool above the ocean" loading="lazy"></div>
+            <div class="b"><img src="assets/img/thumbs/bbq.jpg" alt="Beach barbecue skewers" loading="lazy"></div>
+            <div class="badge-f"><b>4</b>Restaurants &amp; bars</div>
+          </div>
+          <div data-reveal data-delay="1">
+            <span class="tag"><i class="bi bi-cup-hot"></i>Dining</span>
+            <h2>Eat with your <b>toes in the sand</b></h2>
+            <p>From a floating breakfast in your pool to grilled reef fish on the beach at sunset, every meal at Azurea comes with a view. Four venues, one overwater wine cellar, zero dress code.</p>
+            <ul class="chk"><li><i class="bi bi-check-circle-fill"></i>Coral — overwater fine dining</li><li><i class="bi bi-check-circle-fill"></i>Sands — beach grill</li><li><i class="bi bi-check-circle-fill"></i>Tide — all-day café</li><li><i class="bi bi-check-circle-fill"></i>Sunset Bar — swim-up</li></ul>
+            <a href="experiences.html#dining" class="btn-a soft mt-4">See dining <span class="ic" style="background:#fff"><i class="bi bi-arrow-up-right"></i></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sandbg">
+      <div class="wrap">
+        <div class="title" data-reveal><span class="tag"><i class="bi bi-chat-heart"></i>Guest reviews</span><h2>Happy <b>castaways</b></h2></div>
+        <div class="row g-4">
+          <div class="col-md-4" data-reveal data-delay="1"><div class="rev"><div class="st">★★★★★</div><blockquote>“We saw a manta ray from our villa deck on the first morning. The kids still talk about the turtle snorkel every single day.”</blockquote><div class="who"><span class="av">JM</span><div><b>Jessica M.</b><span>Dubai · Family trip</span></div></div></div></div>
+          <div class="col-md-4" data-reveal data-delay="2"><div class="rev"><div class="st">★★★★★</div><blockquote>“The Overwater Pool Villa is unreal. Sliding straight into the lagoon at sunrise is a memory I'll keep forever.”</blockquote><div class="who"><span class="av">RK</span><div><b>Ravi &amp; Kavya</b><span>Bengaluru · Honeymoon</span></div></div></div></div>
+          <div class="col-md-4" data-reveal data-delay="3"><div class="rev"><div class="st">★★★★★</div><blockquote>“Proper sustainability, not greenwashing. We planted coral with the marine team and got photos of it growing months later.”</blockquote><div class="who"><span class="av">TS</span><div><b>Thomas S.</b><span>Hamburg · Solo diver</span></div></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4"><div class="title l mb-0" data-reveal><span class="tag"><i class="bi bi-camera"></i>@azurea.maldives</span><h2>Island <b>moments</b></h2></div><a href="gallery.html" class="more">Full gallery <i class="bi bi-arrow-right"></i></a></div>
+        <div class="igrid" data-reveal>
+          <a href="assets/img/jetty-tall.jpg" data-lightbox="home" data-caption="Morning jetty"><img src="assets/img/thumbs/jetty-tall.jpg" alt="Morning jetty" loading="lazy"></a>
+          <a href="assets/img/palm-tall.jpg" data-lightbox="home" data-caption="Leaning palm"><img src="assets/img/thumbs/palm-tall.jpg" alt="Leaning palm" loading="lazy"></a>
+          <a href="assets/img/seaplane.jpg" data-lightbox="home" data-caption="Seaplane arrival"><img src="assets/img/thumbs/seaplane.jpg" alt="Seaplane arrival" loading="lazy"></a>
+          <a href="assets/img/boat-sandbar.jpg" data-lightbox="home" data-caption="Sandbank picnic"><img src="assets/img/thumbs/boat-sandbar.jpg" alt="Sandbank picnic" loading="lazy"></a>
+          <a href="assets/img/pool-dusk.jpg" data-lightbox="home" data-caption="Pool at dusk"><img src="assets/img/thumbs/pool-dusk.jpg" alt="Pool at dusk" loading="lazy"></a>
+          <a href="assets/img/wave-aerial.jpg" data-lightbox="home" data-caption="Waves from above"><img src="assets/img/thumbs/wave-aerial.jpg" alt="Waves from above" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec pt-0">
+      <div class="wrap"><div class="cta-a" data-reveal>
+        <img src="assets/img/sunset-silhouette.jpg" alt="" loading="lazy">
+        <span class="tag" style="background:rgba(255,255,255,.2);color:#fff"><i class="bi bi-sun"></i>Best rate when you book direct</span>
+        <h2>Your villa over the water is waiting</h2><p>Book direct for complimentary seaplane upgrades on 7+ nights, a sunset dolphin cruise and late check-out.</p>
+        <div class="d-flex gap-2 justify-content-center flex-wrap"><a href="contact.html#reserve" class="btn-a coral">Book your villa <span class="ic"><i class="bi bi-arrow-up-right"></i></span></a><a href="contact.html#inquiry" class="btn-a glass">Talk to us</a></div>
+      </div></div>
+    </section>
+  </main>
+  <div id="ftr" data-top="#ffffff"></div>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

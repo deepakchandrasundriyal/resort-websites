@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Reservations | Maravelle Retreat &amp; Spa, Ubud</title>
+  <meta name="description" content="Reserve your stay or send an inquiry to Maravelle Retreat & Spa, Sayan, Ubud, Bali. Reservations desk open 24 hours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <img src="assets/img/about-sunset-resort.jpg" alt="Resort terrace and pool at sunset">
+      <div class="container-xl">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact &amp; Booking</span></nav>
+        <span class="eyebrow">Contact &amp; Reservations</span>
+        <h1>We'd love to<br>welcome you</h1>
+        <p>Reserve your sanctuary, plan a celebration or simply ask a question — our team replies within a few hours.</p>
+      </div>
+    </section>
+
+    <!-- Contact cards -->
+    <section class="section-sm bg-sand">
+      <div class="container-xl">
+        <div class="row g-4">
+          <div class="col-lg-3 col-sm-6 reveal" data-delay="1"><div class="contact-card"><div class="ic"><i class="bi bi-geo-alt"></i></div><h4>Visit Us</h4><p data-site="address">Jl. Raya Sayan No. 18, Ubud, Bali</p></div></div>
+          <div class="col-lg-3 col-sm-6 reveal" data-delay="2"><div class="contact-card"><div class="ic"><i class="bi bi-telephone"></i></div><h4>Call Us</h4><p><a href="#" data-site="phone"></a><br><span class="small">WhatsApp: </span><a href="#" data-site="whatsapp" class="small"></a></p></div></div>
+          <div class="col-lg-3 col-sm-6 reveal" data-delay="3"><div class="contact-card"><div class="ic"><i class="bi bi-envelope"></i></div><h4>Write to Us</h4><p><a href="#" data-site="email"></a><br><span class="small">Events: </span><a href="#" data-site="events" class="small"></a></p></div></div>
+          <div class="col-lg-3 col-sm-6 reveal" data-delay="4"><div class="contact-card"><div class="ic"><i class="bi bi-clock"></i></div><h4>Opening Hours</h4><p>Reservations: 24 hours<br>Concierge: 7:00 AM – 11:00 PM</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Forms -->
+    <section class="section" id="forms">
+      <span id="reserve" aria-hidden="true"></span><span id="inquiry" aria-hidden="true"></span>
+      <div class="container-xl">
+        <div class="section-title text-center reveal">
+          <span class="eyebrow">Book Direct</span>
+          <h2>Plan your stay</h2>
+          <p>Book direct for our best rate, complimentary airport transfers and a 60-minute spa treatment.</p>
+        </div>
+
+        <div class="row g-4 g-xl-5">
+          <div class="col-lg-8">
+            <div class="form-panel reveal">
+              <div class="form-tabs" role="tablist">
+                <button class="active" data-tab="reserve" role="tab" aria-selected="true" aria-controls="pane-reserve"><i class="bi bi-calendar-check me-2"></i>Reservation</button>
+                <button data-tab="inquiry" role="tab" aria-selected="false" aria-controls="pane-inquiry"><i class="bi bi-chat-square-text me-2"></i>General Inquiry</button>
+              </div>
+
+              <!-- Reservation -->
+              <div class="form-tabpane active" id="pane-reserve" role="tabpanel">
+                <form id="reserveForm" class="lux-form" novalidate>
+                  <div class="row g-4">
+                    <div class="col-md-6"><label for="rIn" class="form-label">Check-in</label><input type="date" class="form-control" id="rIn" required><div class="invalid-feedback">Please choose an arrival date.</div></div>
+                    <div class="col-md-6"><label for="rOut" class="form-label">Check-out</label><input type="date" class="form-control" id="rOut" required><div class="invalid-feedback">Check-out must be after check-in.</div></div>
+                    <div class="col-12"><label for="rRoom" class="form-label">Room or Villa</label><select class="form-select" id="rRoom" required></select><div class="invalid-feedback">Please select a room or villa.</div></div>
+                    <div class="col-md-6"><label for="rAdults" class="form-label">Adults</label><select class="form-select" id="rAdults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select><div class="small text-danger mt-2 cap-note" role="status"></div></div>
+                    <div class="col-md-6"><label for="rKids" class="form-label">Children (under 12)</label><select class="form-select" id="rKids"><option>0</option><option>1</option><option>2</option><option>3</option></select></div>
+                    <div class="col-md-6"><label for="rName" class="form-label">Full Name</label><input type="text" class="form-control" id="rName" autocomplete="name" required minlength="2" placeholder="e.g. Sophie Laurent"><div class="invalid-feedback">Please enter your full name.</div></div>
+                    <div class="col-md-6"><label for="rEmail" class="form-label">Email</label><input type="email" class="form-control" id="rEmail" autocomplete="email" required placeholder="you@example.com"><div class="invalid-feedback">Please enter a valid email address.</div></div>
+                    <div class="col-md-6"><label for="rPhone" class="form-label">Phone</label><input type="tel" class="form-control" id="rPhone" autocomplete="tel" required pattern="[0-9+()\s-]{7,20}" placeholder="+44 20 7946 0000"><div class="invalid-feedback">Please enter a valid phone number.</div></div>
+                    <div class="col-md-6"><label for="rArrive" class="form-label">Arrival Transfer</label><select class="form-select" id="rArrive"><option>Airport pick-up (complimentary)</option><option>I'll arrive by my own transport</option><option>Pick-up from another hotel</option></select></div>
+                    <div class="col-12"><label for="rNotes" class="form-label">Special Requests</label><textarea class="form-control" id="rNotes" placeholder="Celebrations, dietary needs, bed preferences…"></textarea></div>
+                    <div class="col-12">
+                      <div class="form-check"><input class="form-check-input" type="checkbox" id="rTerms" required><label class="form-check-label" for="rTerms">I agree to the booking terms and 14-day free cancellation policy.</label><div class="invalid-feedback">Please accept the terms to continue.</div></div>
+                    </div>
+                    <div class="col-12"><button type="submit" class="btn-lux">Request Reservation <i class="bi bi-arrow-right"></i></button></div>
+                  </div>
+                </form>
+                <div class="form-success" id="reserveSuccess" role="status" aria-live="polite">
+                  <div class="tick"><i class="bi bi-check2"></i></div>
+                  <h3>Thank you, <span id="reserveName"></span>!</h3>
+                  <p>Your reservation request has been received. Your reference number is</p>
+                  <div class="ref" id="reserveRef"></div>
+                  <p>Our reservations team will confirm availability by email to <strong id="reserveEmail"></strong> within 2 hours.</p>
+                  <button class="btn-outline-lux mt-2" id="reserveAgain" type="button">Make Another Request</button>
+                </div>
+              </div>
+
+              <!-- Inquiry -->
+              <div class="form-tabpane" id="pane-inquiry" role="tabpanel">
+                <form id="inquiryForm" class="lux-form" novalidate>
+                  <div class="row g-4">
+                    <div class="col-md-6"><label for="iName" class="form-label">Full Name</label><input type="text" class="form-control" id="iName" autocomplete="name" required minlength="2"><div class="invalid-feedback">Please enter your name.</div></div>
+                    <div class="col-md-6"><label for="iEmail" class="form-label">Email</label><input type="email" class="form-control" id="iEmail" autocomplete="email" required><div class="invalid-feedback">Please enter a valid email address.</div></div>
+                    <div class="col-md-6"><label for="iPhone" class="form-label">Phone <span class="text-muted text-lowercase">(optional)</span></label><input type="tel" class="form-control" id="iPhone" autocomplete="tel" pattern="[0-9+()\s-]{7,20}"><div class="invalid-feedback">Please enter a valid phone number.</div></div>
+                    <div class="col-md-6"><label for="iTopic" class="form-label">Subject</label>
+                      <select class="form-select" id="iTopic" required>
+                        <option value="">Select a topic</option><option>Accommodation &amp; rates</option><option>Weddings &amp; celebrations</option><option>Corporate retreats</option><option>Spa &amp; wellness</option><option>Dining reservations</option><option>Excursions</option><option>Other</option>
+                      </select><div class="invalid-feedback">Please choose a subject.</div></div>
+                    <div class="col-12"><label for="iMsg" class="form-label">Your Message</label><textarea class="form-control" id="iMsg" required minlength="10" placeholder="Tell us how we can help…"></textarea><div class="invalid-feedback">Please write a short message (at least 10 characters).</div></div>
+                    <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="iNews"><label class="form-check-label" for="iNews">Send me seasonal offers and news from Maravelle.</label></div></div>
+                    <div class="col-12"><button type="submit" class="btn-lux">Send Inquiry <i class="bi bi-send"></i></button></div>
+                  </div>
+                </form>
+                <div class="form-success" id="inquirySuccess" role="status" aria-live="polite">
+                  <div class="tick"><i class="bi bi-envelope-check"></i></div>
+                  <h3>Thank you, <span id="inquiryName"></span>.</h3>
+                  <p>Your message is with our guest relations team. We usually reply within 4 hours.</p>
+                  <button class="btn-outline-lux mt-2" id="inquiryAgain" type="button">Send Another Message</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Summary -->
+          <div class="col-lg-4">
+            <aside class="summary-card reveal" aria-label="Stay summary">
+              <div class="thumb"><img id="sumImg" src="assets/img/room-garden-suite.jpg" alt=""></div>
+              <span class="eyebrow">Your Stay</span>
+              <h4 id="sumRoom">Garden Suite</h4>
+              <div class="row-line"><span>Dates</span><span id="sumDates">—</span></div>
+              <div class="row-line"><span>Length</span><span id="sumNights">—</span></div>
+              <div class="row-line"><span>Guests</span><span id="sumGuests">2 adults</span></div>
+              <div class="row-line"><span>Room rate</span><span id="sumRate">—</span></div>
+              <div class="row-line"><span>Tax &amp; service (21%)</span><span id="sumTax">—</span></div>
+              <div class="total"><span>Estimated total</span><strong id="sumTotal">—</strong></div>
+              <p class="small mt-3 mb-0"><i class="bi bi-shield-check me-1"></i>No payment taken now. Free cancellation up to 14 days before arrival.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section bg-sand">
+      <div class="container-xl">
+        <div class="row g-5 align-items-stretch">
+          <div class="col-lg-5">
+            <div class="reveal">
+              <span class="eyebrow">Location</span>
+              <h2>Finding Maravelle</h2>
+              <p>We sit on Sayan Ridge, west of central Ubud, overlooking the Ayung River. Complimentary chauffeured transfers are included for every stay.</p>
+              <ul class="distance-list mt-4 mb-4">
+                <li><span><i class="bi bi-shop"></i>Ubud Palace &amp; Market</span><span>10 min</span></li>
+                <li><span><i class="bi bi-tree"></i>Sacred Monkey Forest</span><span>12 min</span></li>
+                <li><span><i class="bi bi-flower1"></i>Tegallalang Rice Terraces</span><span>25 min</span></li>
+                <li><span><i class="bi bi-water"></i>Seminyak Beach</span><span>60 min</span></li>
+                <li><span><i class="bi bi-airplane"></i>Ngurah Rai International Airport</span><span>75 min</span></li>
+              </ul>
+              <a href="#" class="btn-lux" id="directionsBtn" target="_blank" rel="noopener">Get Directions <i class="bi bi-signpost-2"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="map-box reveal">
+              <img src="assets/img/hero-rice-terraces.jpg" alt="" loading="lazy">
+              <div class="map-overlay">
+                <div class="map-pin"><i class="bi bi-geo-alt-fill"></i></div>
+                <h4>Maravelle Retreat &amp; Spa</h4>
+                <p class="text-white-50 mb-4">Sayan Ridge · Ubud · Bali</p>
+                <button class="btn-ghost" id="loadMap" type="button">Load Interactive Map</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container-xl">
+        <div class="row g-5">
+          <div class="col-lg-5 reveal">
+            <span class="eyebrow">Before You Travel</span>
+            <h2>Frequently asked questions</h2>
+            <p>Everything you need to know about arriving in Bali and staying with us.</p>
+          </div>
+          <div class="col-lg-7 reveal">
+            <div class="accordion lux-accordion" id="contactFaq">
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c1" aria-expanded="true">When is the best time to visit Ubud?</button></h3>
+                <div id="c1" class="accordion-collapse collapse show" data-bs-parent="#contactFaq"><div class="accordion-body">The dry season from April to October brings sunny days and cool evenings. The green season (November–March) offers lush landscapes, short afternoon showers and our best seasonal rates.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2" aria-expanded="false">How do I get from the airport?</button></h3>
+                <div id="c2" class="accordion-collapse collapse" data-bs-parent="#contactFaq"><div class="accordion-body">Share your flight details when booking and our chauffeur will meet you in the arrivals hall with chilled towels and refreshments. The drive takes around 75 minutes.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3" aria-expanded="false">Is a deposit required to confirm my booking?</button></h3>
+                <div id="c3" class="accordion-collapse collapse" data-bs-parent="#contactFaq"><div class="accordion-body">Once we confirm availability, we send a secure payment link for a one-night deposit. The balance is settled at check-out.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c4" aria-expanded="false">Do you cater to dietary requirements?</button></h3>
+                <div id="c4" class="accordion-collapse collapse" data-bs-parent="#contactFaq"><div class="accordion-body">Yes — vegetarian, vegan, gluten-free, halal and other requirements are welcomed. Mention them in your request and our chefs will prepare accordingly.</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById("directionsBtn").href = window.SITE.mapsUrl;</script>
+</body>
+</html>

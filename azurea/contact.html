@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Booking | Azurea Atoll Resort, Maldives</title>
+  <meta name="description" content="Book a beach or overwater villa at Azurea Atoll Resort in the Maldives in three easy steps.">
+  <meta name="theme-color" content="#14b1ad">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="contact">
+  
+  <div id="hdr"></div>
+  <main>
+
+    <section class="phero">
+      <div class="phero-card">
+        <img src="assets/img/seaplane.jpg" alt="Seaplane over turquoise water">
+        <div class="phero-glass" data-reveal>
+          <nav class="bc" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><span>Contact</span></nav>
+          <span class="tag"><i class="bi bi-chat-dots"></i>Contact &amp; booking</span>
+          <h1>Let's plan your <b>escape</b></h1>
+          <p>Book in three easy steps or send us a message — we reply within the hour, 24/7.</p>
+        </div>
+      </div>
+    </section>
+    <section class="sec pb-4">
+      <div class="wrap">
+        <div class="row g-3">
+          <div class="col-6 col-lg-3" data-reveal data-delay="1"><div class="contact-c"><div class="ic"><i class="bi bi-telephone"></i></div><h4>Call</h4><p><a href="#" data-site="phone"></a></p></div></div>
+          <div class="col-6 col-lg-3" data-reveal data-delay="2"><div class="contact-c"><div class="ic"><i class="bi bi-whatsapp"></i></div><h4>WhatsApp</h4><p><a href="#" data-site="whatsapp"></a></p></div></div>
+          <div class="col-6 col-lg-3" data-reveal data-delay="3"><div class="contact-c"><div class="ic"><i class="bi bi-envelope-heart"></i></div><h4>Email</h4><p><a href="#" data-site="email" style="word-break:break-all"></a></p></div></div>
+          <div class="col-6 col-lg-3" data-reveal data-delay="4"><div class="contact-c"><div class="ic"><i class="bi bi-geo-alt"></i></div><h4>Island</h4><p>Baa Atoll, Maldives<br>GMT+5</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec pt-4" id="reserve">
+      <div class="wrap">
+        <div class="title" data-reveal><span class="tag"><i class="bi bi-calendar2-heart"></i>Reservation</span><h2>Book in <b>three steps</b></h2></div>
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="steps" role="list">
+              <button type="button" class="step-i" role="listitem"><b><span>1</span></b><em class="fst-normal">Dates &amp; villa</em></button>
+              <button type="button" class="step-i" role="listitem"><b><span>2</span></b><em class="fst-normal">Guests &amp; extras</em></button>
+              <button type="button" class="step-i" role="listitem"><b><span>3</span></b><em class="fst-normal">Your details</em></button>
+            </div>
+            <div class="stepbar"><span></span></div>
+            <form id="reserveForm" class="aform" novalidate>
+              <div class="fstep">
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="rIn">Check in</label><input type="date" class="form-control" id="rIn" required><div class="invalid-feedback">Choose your arrival date.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rOut">Check out</label><input type="date" class="form-control" id="rOut" required><div class="invalid-feedback">Check-out must be after check-in.</div></div>
+                  <div class="col-12"><label class="form-label">Choose your villa</label><select class="visually-hidden" id="rRoom" required aria-label="Villa"></select><div class="villa-pick"><label class="vp"><input type="radio" name="villaPick" value="beach-villa"><img src="assets/img/thumbs/room-boho.jpg" alt=""><span>Beach Villa<small>from $1,150</small></span></label><label class="vp"><input type="radio" name="villaPick" value="sunset-pool-villa"><img src="assets/img/thumbs/deck-pool.jpg" alt=""><span>Sunset Beach Pool Villa<small>from $1,680</small></span></label><label class="vp"><input type="radio" name="villaPick" value="lagoon-water-villa"><img src="assets/img/thumbs/bungalows.jpg" alt=""><span>Lagoon Water Villa<small>from $1,890</small></span></label><label class="vp"><input type="radio" name="villaPick" value="overwater-pool-villa"><img src="assets/img/thumbs/aerial-villas.jpg" alt=""><span>Overwater Pool Villa<small>from $2,450</small></span></label><label class="vp"><input type="radio" name="villaPick" value="ocean-residence"><img src="assets/img/thumbs/room-living.jpg" alt=""><span>Two-Bedroom Ocean Residence<small>from $4,900</small></span></label><label class="vp"><input type="radio" name="villaPick" value="azurea-reserve"><img src="assets/img/thumbs/jetty-island.jpg" alt=""><span>The Azurea Reserve<small>from $11,500</small></span></label></div><div class="small text-danger mt-2" data-pick-msg hidden>Please pick a villa to continue.</div></div>
+                </div>
+                <div class="d-flex justify-content-end mt-4"><button type="button" class="btn-a" data-step-next>Continue <i class="bi bi-arrow-right"></i></button></div>
+              </div>
+              <div class="fstep">
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="rAdults">Adults</label><div class="counter"><button type="button" data-d="-" aria-label="Fewer adults">−</button><select id="rAdults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select><button type="button" data-d="+" aria-label="More adults">+</button></div><div class="small text-danger mt-1" data-cap-note role="status"></div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rKids">Children</label><div class="counter"><button type="button" data-d="-" aria-label="Fewer children">−</button><select id="rKids"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select><button type="button" data-d="+" aria-label="More children">+</button></div></div>
+                  <div class="col-12"><label class="form-label">Add-ons</label><div class="row g-2">
+                    <div class="col-md-6"><label class="addon"><i class="bi bi-airplane"></i><span>Seaplane return transfer<small>$890 per guest</small></span><input class="form-check-input" type="checkbox" data-extra="890" data-per="guest"></label></div>
+                    <div class="col-md-6"><label class="addon"><i class="bi bi-infinity"></i><span>Azurea Unlimited plan<small>$420 per night</small></span><input class="form-check-input" type="checkbox" data-extra="420" data-per="night"></label></div>
+                    <div class="col-md-6"><label class="addon"><i class="bi bi-moon-stars"></i><span>Sandbank dinner<small>$650 per couple</small></span><input class="form-check-input" type="checkbox" data-extra="650"></label></div>
+                    <div class="col-md-6"><label class="addon"><i class="bi bi-flower1"></i><span>Couples' spa journey<small>$520</small></span><input class="form-check-input" type="checkbox" data-extra="520"></label></div>
+                  </div></div>
+                </div>
+                <div class="d-flex justify-content-between mt-4"><button type="button" class="btn-a soft" data-step-prev><i class="bi bi-arrow-left"></i> Back</button><button type="button" class="btn-a" data-step-next>Continue <i class="bi bi-arrow-right"></i></button></div>
+              </div>
+              <div class="fstep">
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="rName">Full name</label><input class="form-control" id="rName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rEmail">Email</label><input type="email" class="form-control" id="rEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rPhone">Phone / WhatsApp</label><input type="tel" class="form-control" id="rPhone" required pattern="[0-9+()\s-]{7,20}" autocomplete="tel"><div class="invalid-feedback">Please enter a valid number.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="rOcc">Occasion</label><select class="form-select" id="rOcc"><option>Just because</option><option>Honeymoon</option><option>Anniversary</option><option>Birthday</option><option>Family holiday</option></select></div>
+                  <div class="col-12"><label class="form-label" for="rNote">Anything else?</label><textarea class="form-control" id="rNote" placeholder="Flight details, dietary needs, surprises…"></textarea></div>
+                  <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="rTerms" required><label class="form-check-label" for="rTerms">I agree to the booking terms and 30-day free cancellation policy.</label><div class="invalid-feedback">Please accept to continue.</div></div></div>
+                </div>
+                <div class="d-flex justify-content-between mt-4"><button type="button" class="btn-a soft" data-step-prev><i class="bi bi-arrow-left"></i> Back</button><button type="submit" class="btn-a coral">Request booking <i class="bi bi-send"></i></button></div>
+              </div>
+            </form>
+            <div class="ok" data-success="reserve" role="status" aria-live="polite" hidden>
+              <div class="ic"><i class="bi bi-check-lg"></i></div>
+              <h3>Shukuriyya, <span data-out="first"></span>!</h3>
+              <p>Your booking request is in. Reference:</p>
+              <div class="ref" data-out="ref"></div>
+              <p>Your Thakuru will confirm by email to <strong data-out="email"></strong> within the hour.</p>
+              <button type="button" class="btn-a soft" data-reset>Make another booking</button>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <aside class="sum-g" aria-label="Booking summary">
+              <div class="im"><img data-sum="img" src="assets/img/room-boho.jpg" alt=""></div>
+              <div class="b">
+                <h4 data-sum="room">Beach Villa</h4>
+                <div class="r"><span>Dates</span><span data-sum="dates">—</span></div>
+                <div class="r"><span>Nights</span><span data-sum="nights">—</span></div>
+                <div class="r"><span>Guests</span><span data-sum="guests">—</span></div>
+                <div class="r"><span>Villa rate</span><span data-sum="rate">—</span></div>
+                <div class="r"><span>Add-ons</span><span data-sum="extras">—</span></div>
+                <div class="r"><span>Taxes &amp; service</span><span data-sum="tax">—</span></div>
+                <div class="t"><span>Estimated total</span><b data-sum="total">—</b></div>
+                <p class="small mt-3 mb-0" style="color:rgba(255,255,255,.6)"><i class="bi bi-shield-check me-1"></i>No payment until we confirm.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec foam" id="inquiry">
+      <div class="wrap">
+        <div class="row g-5">
+          <div class="col-lg-5" data-reveal>
+            <span class="tag"><i class="bi bi-chat-heart"></i>General enquiry</span>
+            <h2>Just want to <b>ask?</b></h2>
+            <p>Weddings, group stays, diving courses or dietary questions — drop us a line.</p>
+            <ul class="journey mt-4">
+              <li><span class="i"><i class="bi bi-airplane-engines"></i></span><div><b>Fly to Malé (MLE)</b><span>Direct from Dubai, Doha, Istanbul, London, Mumbai</span></div></li>
+              <li><span class="i"><i class="bi bi-person-raised-hand"></i></span><div><b>Meet our team</b><span>At the Azurea seaplane lounge</span></div></li>
+              <li><span class="i"><i class="bi bi-airplane"></i></span><div><b>Seaplane, 35 min</b><span>Window seats &amp; atoll views</span></div></li>
+              <li><span class="i"><i class="bi bi-umbrella"></i></span><div><b>Welcome to Azurea</b><span>Shoes off — you won't need them</span></div></li>
+            </ul>
+          </div>
+          <div class="col-lg-7" data-reveal data-delay="1">
+            <div class="rev">
+              <form id="inquiryForm" class="aform" novalidate>
+                <div class="row g-3">
+                  <div class="col-sm-6"><label class="form-label" for="iName">Name</label><input class="form-control" id="iName" required minlength="2" autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                  <div class="col-sm-6"><label class="form-label" for="iEmail">Email</label><input type="email" class="form-control" id="iEmail" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                  <div class="col-12"><label class="form-label" for="iTopic">Topic</label><select class="form-select" id="iTopic" required><option value="">Pick a topic</option><option>Villas &amp; availability</option><option>Weddings &amp; vow renewals</option><option>Diving &amp; marine programmes</option><option>Group or buyout</option><option>Other</option></select><div class="invalid-feedback">Please choose a topic.</div></div>
+                  <div class="col-12"><label class="form-label" for="iMsg">Message</label><textarea class="form-control" id="iMsg" required minlength="10"></textarea><div class="invalid-feedback">At least 10 characters, please.</div></div>
+                  <div class="col-12"><button class="btn-a" type="submit">Send message <i class="bi bi-send"></i></button></div>
+                </div>
+              </form>
+              <div class="ok" data-success="inquiry" role="status" aria-live="polite" hidden>
+                <div class="ic"><i class="bi bi-envelope-check"></i></div>
+                <h3>Thanks, <span data-out="first"></span>!</h3>
+                <p>We'll reply within the hour.</p>
+                <button type="button" class="btn-a soft" data-reset>Send another</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap row g-4 mx-auto align-items-stretch">
+        <div class="col-lg-8" data-reveal><div class="map-a" data-map><img src="assets/img/hero-villas.jpg" alt="" loading="lazy"><div class="ov" data-map-overlay><h4 class="mb-1">Azurea Island</h4><p class="small">Baa Atoll · 5.2° N, 73.1° E</p><button class="btn-a sm" type="button" data-load-map><i class="bi bi-map"></i> Load map</button></div></div></div>
+        <div class="col-lg-4" data-reveal data-delay="1">
+          <div class="accordion acc-a" id="fc">
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c1" aria-expanded="true">Best time to visit?</button></h3><div id="c1" class="accordion-collapse collapse show" data-bs-parent="#fc"><div class="accordion-body">December to April brings calm seas and sunshine. June to November is manta season with lush, quieter days.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2" aria-expanded="false">Do I need a visa?</button></h3><div id="c2" class="accordion-collapse collapse" data-bs-parent="#fc"><div class="accordion-body">Most nationalities receive a free 30-day visa on arrival. Please check the latest requirements before you travel.</div></div></div>
+            <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c3" aria-expanded="false">Is Wi-Fi available?</button></h3><div id="c3" class="accordion-collapse collapse" data-bs-parent="#fc"><div class="accordion-body">Yes, fast fibre Wi-Fi covers every villa and beach — though we hope you'll forget about it.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="ftr" data-top="#ffffff"></div>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
