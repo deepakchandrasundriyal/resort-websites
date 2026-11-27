@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservations &amp; Parties | Coal &amp; Copper, Bengaluru</title>
+  <meta name="description" content="Book a table at Coal &amp; Copper in Indiranagar, or plan a party for 15 to 150 guests with grill and beer packages.">
+  <meta name="theme-color" content="#1b1714">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="reservations">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="hdr"></div>
+  <main id="main">
+
+    <section class="phero">
+      <img src="assets/img/crowd-table.jpg" alt="">
+      <div class="wrap phero-in">
+        <span class="eyb">Reservations</span>
+        <h1 data-reveal>Book a table, or the whole place</h1>
+        <p class="lead" data-reveal data-delay="1">Tables for up to 12, and parties from 15 to 150 guests. We confirm on WhatsApp.</p>
+      </div>
+    </section>
+    <section class="sec" id="book">
+      <div class="wrap">
+        <div data-tabs>
+          <div class="rtabs" role="tablist"><button type="button" data-tab="table" class="is-active" role="tab" aria-selected="true"><i class="bi bi-calendar2-check"></i>Book a table</button><button type="button" data-tab="party" role="tab" aria-selected="false"><i class="bi bi-balloon"></i>Party & events</button></div>
+
+          <div data-pane="table" class="is-active">
+            <div class="row g-5">
+              <div class="col-lg-7">
+                <form id="tblForm" class="frm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-sm-6"><label for="tDate">Date</label><input id="tDate" type="date" class="form-control" required><div class="invalid-feedback">Please choose a date.</div></div>
+                    <div class="col-sm-6"><label for="tTime">Time</label><select id="tTime" class="form-select" required><option value="12:00">12:00 pm</option><option value="12:30">12:30 pm</option><option value="13:00">1:00 pm</option><option value="13:30">1:30 pm</option><option value="14:00">2:00 pm</option><option value="14:30">2:30 pm</option><option value="15:00">3:00 pm</option><option value="15:30">3:30 pm</option><option value="16:00">4:00 pm</option><option value="16:30">4:30 pm</option><option value="17:00">5:00 pm</option><option value="17:30">5:30 pm</option><option value="18:00">6:00 pm</option><option value="18:30">6:30 pm</option><option value="19:00">7:00 pm</option><option value="19:30">7:30 pm</option><option value="20:00" selected>8:00 pm</option><option value="20:30">8:30 pm</option><option value="21:00">9:00 pm</option><option value="21:30">9:30 pm</option><option value="22:00">10:00 pm</option><option value="22:30">10:30 pm</option><option value="23:00">11:00 pm</option></select><div class="invalid-feedback">Please choose a time later today.</div></div>
+                    <div class="col-sm-6"><label for="tAdults">Adults</label><select id="tAdults" class="form-select"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></div>
+                    <div class="col-sm-6"><label for="tKids">Children</label><select id="tKids" class="form-select"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+                    <div class="col-12"><span class="lbl">Where would you like to sit?</span><div class="areas"><label class="area"><input type="radio" name="tArea" value="family" checked><i class="bi bi-house-heart"></i><b>Family floor</b><small>Ground floor, kids welcome</small></label><label class="area"><input type="radio" name="tArea" value="garden"><i class="bi bi-tree"></i><b>Beer garden</b><small>Open-air, under the rain tree</small></label><label class="area"><input type="radio" name="tArea" value="bar"><i class="bi bi-cup-straw"></i><b>Bar counter</b><small>21+ only, up to 4 guests</small></label></div><p class="invalid-msg" id="tAreaMsg" aria-live="polite" hidden></p></div>
+                    <div class="col-sm-6"><label for="tOcc">Occasion</label><select id="tOcc" class="form-select"><option>None</option><option>Birthday</option><option>Anniversary</option><option>Office drinks</option><option>Date night</option></select></div>
+                    <div class="col-sm-6 d-flex align-items-end"><div class="form-check mb-2"><input class="form-check-input" type="checkbox" id="tChair"><label class="form-check-label" for="tChair">I need a high chair</label></div></div>
+                    <div class="col-md-6"><label for="tName">Full name</label><input id="tName" class="form-control" required autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                    <div class="col-md-6"><label for="tPhone">Mobile (WhatsApp)</label><input id="tPhone" type="tel" class="form-control" required autocomplete="tel" pattern="[0-9+ ]{10,15}"><div class="invalid-feedback">Please enter a valid mobile number.</div></div>
+                    <div class="col-12"><label for="tNote">Anything we should know?</label><input id="tNote" class="form-control" placeholder="e.g. a cake is coming, wheelchair access"></div>
+                    <div class="col-12"><button class="btn-c light" type="submit">Book table</button></div>
+                  </div>
+                </form>
+                <div class="thanks" id="tblDone" hidden role="status">
+                  <div class="ok"><i class="bi bi-check2"></i></div>
+                  <h3>See you soon, <span data-tt="first"></span>.</h3>
+                  <p class="muted">Table for <b data-tt="pax"></b>, <b data-tt="area"></b>, on <b data-tt="when"></b>.</p>
+                  <div class="ref" data-tt="ref"></div>
+                  <p class="muted">We'll confirm on WhatsApp in a few minutes. Tables are held for 15 minutes.</p>
+                  <button type="button" class="btn-c line" data-again="tbl">Book another table</button>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <aside class="bsum" aria-live="polite">
+                  <h4>Your table</h4>
+                  <div class="r"><span>Date</span><span data-ts="date"></span></div>
+                  <div class="r"><span>Time</span><span data-ts="time"></span></div>
+                  <div class="r"><span>Guests</span><span data-ts="pax"></span></div>
+                  <div class="r"><span>Area</span><span data-ts="area"></span></div>
+                  <div class="t"><span>That night</span><b data-ts="event"></b></div>
+                  <p class="note" data-ts="hh"></p>
+                </aside>
+                <div class="hours mt-4"><h4>Opening hours</h4><ul class="dist"><li>Monday – Thursday <b>12 pm – 12 am</b></li><li>Friday – Saturday <b>12 pm – 1 am</b></li><li>Sunday <b>12 pm – 12 am</b></li><li>Kitchen closes <b>11:30 pm</b></li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <div data-pane="party">
+            <div class="row g-5">
+              <div class="col-lg-7">
+                <form id="partyForm" class="frm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-sm-6"><label for="pType">Event</label><select id="pType" class="form-select"><option>Birthday party</option><option>Office party</option><option>Farewell</option><option>Engagement / pre-wedding</option><option>Screening night</option><option>Something else</option></select></div>
+                    <div class="col-sm-6"><label for="pDate">Date</label><input id="pDate" type="date" class="form-control" required><div class="invalid-feedback">Please choose a date at least 3 days ahead.</div></div>
+                    <div class="col-sm-6"><label for="pGuests">Guests</label><input id="pGuests" type="number" class="form-control" min="15" max="150" value="30" required><div class="invalid-feedback" id="pGuestsMsg">Parties are for 15 to 150 guests.</div></div>
+                    <div class="col-sm-6"><label for="pSlot">Time</label><select id="pSlot" class="form-select"><option>Lunch (12 pm – 4 pm)</option><option selected>Evening (7 pm – 11 pm)</option><option>Late (9 pm – 1 am, Fri &amp; Sat)</option></select></div>
+                    <div class="col-12"><span class="lbl">Space</span><div class="areas"><label class="area"><input type="radio" name="pSpace" value="mezz" data-cap="40" checked><b>The Mezzanine</b><small>Up to 40 guests</small><small>Upstairs, with its own bar and the small stage.</small></label><label class="area"><input type="radio" name="pSpace" value="garden" data-cap="80"><b>Beer garden</b><small>Up to 80 guests</small><small>Open-air courtyard under the rain tree.</small></label><label class="area"><input type="radio" name="pSpace" value="venue" data-cap="150"><b>Full venue</b><small>Up to 150 guests</small><small>The whole place for your event.</small></label></div></div>
+                    <div class="col-12"><span class="lbl">Package (per guest)</span><div class="pkgs"><label class="pkg"><input type="radio" name="pPkg" value="classic" data-price="1299"><span class="pkg-h"><b>Classic</b><em>₹1,299</em></span><small>Starters, a main from the grill or tandoor, dessert and soft drinks.</small></label><label class="pkg"><input type="radio" name="pPkg" value="feast" data-price="1799" checked><span class="pkg-h"><b>Grill feast</b><em>₹1,799</em></span><small>Mixed grill platters, pizzas, sides, dessert and two house beers.</small></label><label class="pkg"><input type="radio" name="pPkg" value="taps" data-price="2499"><span class="pkg-h"><b>Unlimited taps</b><em>₹2,499</em></span><small>Grill feast plus unlimited house beer and mocktails for 3 hours.</small></label></div></div>
+                    <div class="col-sm-6"><div class="form-check"><input class="form-check-input" type="checkbox" id="pCake" data-price="2500"><label class="form-check-label" for="pCake">Custom cake (₹2,500)</label></div></div>
+                    <div class="col-sm-6"><div class="form-check"><input class="form-check-input" type="checkbox" id="pDecor" data-price="6000"><label class="form-check-label" for="pDecor">Balloons & decor (₹6,000)</label></div></div>
+                    <div class="col-md-6"><label for="pName">Full name</label><input id="pName" class="form-control" required autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                    <div class="col-md-6"><label for="pPhone">Mobile (WhatsApp)</label><input id="pPhone" type="tel" class="form-control" required autocomplete="tel" pattern="[0-9+ ]{10,15}"><div class="invalid-feedback">Please enter a valid mobile number.</div></div>
+                    <div class="col-12"><label for="pEmail">Email</label><input id="pEmail" type="email" class="form-control" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                    <div class="col-12"><button class="btn-c light" type="submit">Send party request</button></div>
+                  </div>
+                </form>
+                <div class="thanks" id="partyDone" hidden role="status">
+                  <div class="ok"><i class="bi bi-check2"></i></div>
+                  <h3>Let's plan it, <span data-pt="first"></span>.</h3>
+                  <p class="muted"><b data-pt="what"></b> for <b data-pt="pax"></b> on <b data-pt="when"></b>.</p>
+                  <div class="ref" data-pt="ref"></div>
+                  <p class="muted">Our events manager will call within one working day with a quote. A copy goes to <b data-pt="email"></b>.</p>
+                  <button type="button" class="btn-c line" data-again="party">Plan another event</button>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <aside class="bsum" aria-live="polite">
+                  <h4>Party estimate</h4>
+                  <div class="r"><span>Package</span><span data-ps="pkg"></span></div>
+                  <div class="r"><span>Space</span><span data-ps="space"></span></div>
+                  <div class="r"><span>Extras</span><span data-ps="extras"></span></div>
+                  <div class="r"><span>Subtotal</span><span data-ps="sub"></span></div>
+                  <div class="r"><span>Advance (25%)</span><span data-ps="adv"></span></div>
+                  <div class="t"><span>Estimate</span><b data-ps="total"></b></div>
+                  <p class="note">Plus taxes. Food is taxed at 5% GST; alcohol as per Karnataka excise. The advance confirms the date and is adjusted in the final bill.</p>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="sec alt">
+      <div class="wrap">
+        <div class="row g-5">
+          <div class="col-lg-5" data-reveal><span class="eyb">Questions</span><h2>Get in touch</h2><p>Corporate tabs, gift cards, brewery tours or anything else.</p>
+            <div class="row g-3 mt-2"><div class="col-sm-6" data-reveal data-delay="0"><div class="ci"><div class="ic"><i class="bi bi-geo-alt"></i></div><h3>Find us</h3><p>1184, 12th Main, HAL 2nd Stage<br>Indiranagar, Bengaluru 560008</p></div></div><div class="col-sm-6" data-reveal data-delay="1"><div class="ci"><div class="ic"><i class="bi bi-whatsapp"></i></div><h3>WhatsApp</h3><p><a data-site="whatsapp" href="#"></a></p></div></div></div></div>
+          <div class="col-lg-7" data-reveal data-delay="1">
+          <form id="inquiryForm" class="frm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6"><label for="iName">Full name</label><input id="iName" class="form-control" required autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+              <div class="col-md-6"><label for="iEmail">Email</label><input id="iEmail" type="email" class="form-control" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+              <div class="col-md-6"><label for="iPhone">Phone / WhatsApp</label><input id="iPhone" type="tel" class="form-control" autocomplete="tel"></div>
+              <div class="col-md-6"><label for="iTopic">Topic</label><select id="iTopic" class="form-select"><option>Corporate account</option><option>Gift cards</option><option>Brewery tour</option><option>Feedback</option><option>Something else</option></select></div>
+              <div class="col-12"><label for="iMsg">Message</label><textarea id="iMsg" class="form-control" required minlength="10"></textarea><div class="invalid-feedback">Please write at least 10 characters.</div></div>
+              <div class="col-12"><button class="btn-c light" type="submit">Send message <i class="bi bi-send"></i></button></div>
+            </div>
+          </form>
+          <div class="thanks" data-success="inquiry" hidden role="status">
+            <div class="ok"><i class="bi bi-chat-heart"></i></div>
+            <h3>Thanks for writing, <span data-out="first"></span>!</h3>
+            <p class="muted">We reply within one working day.</p>
+            <button type="button" class="btn-c light" data-reset>Send another message</button>
+          </div></div>
+        </div>
+      </div>
+    </section>
+    <section class="sec">
+      <div class="wrap"><div class="mapbox" data-map><img src="assets/img/beer-garden.jpg" alt="" loading="lazy">
+      <div class="ov" data-map-overlay><h3>Coal &amp; Copper</h3><p class="muted">12th Main, Indiranagar, Bengaluru</p><button type="button" class="btn-c light" data-load-map><i class="bi bi-geo-alt"></i> Load map</button>
+      <p class="small muted mt-2 mb-0">Loads Google Maps.</p></div></div></div>
+    </section>
+  </main>
+  <div id="ftr"></div>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

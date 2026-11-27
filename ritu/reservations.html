@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservations | Ritu, Mumbai</title>
+  <meta name="description" content="Reserve a table at Ritu in Lower Parel, Mumbai: choose a date, time, tasting menu and pairing.">
+  <meta name="theme-color" content="#121110">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="reservations">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="hdr"></div>
+  <main id="main">
+
+    <section class="phero">
+      <img src="assets/img/menu-table.jpg" alt="">
+      <div class="wrap phero-in">
+        <span class="eyb">Reservations</span>
+        <h1 data-reveal>Reserve a table</h1>
+        <p class="lead" data-reveal data-delay="1">Dinner Tuesday to Sunday, seatings from 7 pm. Tables can be booked up to 60 days ahead.</p>
+      </div>
+    </section>
+    <section class="sec" id="book">
+      <div class="wrap">
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <form id="tableForm" class="frm" novalidate>
+              <div class="step"><span>01</span>Date and party</div>
+              <div class="row g-3">
+                <div class="col-sm-6"><label for="tbDate">Date</label><input id="tbDate" type="date" class="form-control" required><div class="invalid-feedback">Please choose a date (we're closed on Mondays).</div></div>
+                <div class="col-sm-6"><label for="tbPax">Guests</label><select id="tbPax" class="form-select"><option value="1">1 guest</option><option value="2" selected>2 guests</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option><option value="7">7 guests</option><option value="8">8 guests</option><option value="9">9 or more (private room)</option></select></div>
+              </div>
+              <p class="cap-note" id="tbNote" aria-live="polite"></p>
+              <div class="step"><span>02</span>Time</div>
+              <div class="slots" id="tbSlots" role="radiogroup" aria-label="Available times"></div>
+              <input type="hidden" id="tbTime" required>
+              <p class="invalid-msg" id="tbTimeMsg" hidden>Please choose a time.</p>
+              <div class="step"><span>03</span>Menu and seating</div>
+              <div class="row g-3">
+                <div class="col-12"><div class="opts"><label class="opt"><input type="radio" name="tbMenu" value="ritu" data-price="5200" checked><span><b>Ritu tasting menu</b><small>Nine courses</small></span><em>₹5,200</em></label><label class="opt"><input type="radio" name="tbMenu" value="short" data-price="3800"><span><b>Short tasting menu</b><small>Six courses</small></span><em>₹3,800</em></label><label class="opt"><input type="radio" name="tbMenu" value="veg" data-price="4800"><span><b>Vegetarian tasting menu</b><small>Nine courses</small></span><em>₹4,800</em></label></div></div>
+                <div class="col-sm-6"><label for="tbSeat">Seating</label><select id="tbSeat" class="form-select"><option value="room" data-price="0">Dining room</option><option value="counter" data-price="1500">Chef's counter (+₹1,500 per guest)</option></select></div>
+                <div class="col-sm-6"><label for="tbPair">Pairing</label><select id="tbPair" class="form-select"><option value="0">No pairing</option><option value="3900">Wine pairing (₹3,900)</option><option value="1900">Zero-proof pairing (₹1,900)</option></select></div>
+                <div class="col-sm-6"><label for="tbOcc">Occasion</label><select id="tbOcc" class="form-select"><option>None</option><option>Birthday</option><option>Anniversary</option><option>Business dinner</option><option>Proposal</option></select></div>
+                <div class="col-sm-6"><label for="tbDiet">Allergies or diet</label><input id="tbDiet" class="form-control" placeholder="e.g. no shellfish, Jain"></div>
+              </div>
+              <div class="step"><span>04</span>Your details</div>
+              <div class="row g-3">
+                <div class="col-md-6"><label for="tbName">Full name</label><input id="tbName" class="form-control" required autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+                <div class="col-md-6"><label for="tbPhone">Mobile</label><input id="tbPhone" type="tel" class="form-control" required autocomplete="tel" pattern="[0-9+ ]{10,15}"><div class="invalid-feedback">Please enter a valid mobile number.</div></div>
+                <div class="col-12"><label for="tbEmail">Email</label><input id="tbEmail" type="email" class="form-control" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+                <div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="tbTerms" required><label class="form-check-label" for="tbTerms">I understand tables are held for 15 minutes and that cancellations need 24 hours' notice.</label><div class="invalid-feedback">Please accept to continue.</div></div></div>
+                <div class="col-12"><button class="btn-r gold" type="submit">Request reservation</button></div>
+              </div>
+            </form>
+            <div class="thanks" id="tbDone" hidden role="status">
+              <div class="ok"><i class="bi bi-check2"></i></div>
+              <h3>Thank you, <span data-tb="first"></span>.</h3>
+              <p class="muted">Your table for <b data-tb="pax"></b> on <b data-tb="when"></b> is requested.</p>
+              <div class="ref" data-tb="ref"></div>
+              <p class="muted">We'll confirm on WhatsApp within the hour. A copy goes to <b data-tb="email"></b>.</p>
+              <button type="button" class="btn-r line" id="tbAgain">Make another reservation</button>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <aside class="bsum" aria-live="polite">
+              <h4>Your evening</h4>
+              <div class="r"><span>Date</span><span data-tsm="date">Choose a date</span></div>
+              <div class="r"><span>Time</span><span data-tsm="time">Choose a time</span></div>
+              <div class="r"><span>Guests</span><span data-tsm="pax"></span></div>
+              <div class="r"><span>Menu</span><span data-tsm="menu"></span></div>
+              <div class="r"><span>Seating</span><span data-tsm="seat"></span></div>
+              <div class="r"><span>Pairing</span><span data-tsm="pair"></span></div>
+              <div class="r"><span>GST (5%)</span><span data-tsm="tax"></span></div>
+              <div class="t"><span>Estimated bill</span><b data-tsm="total"></b></div>
+              <p class="note">Estimate only; you pay at the table. No deposit needed for parties up to 8.</p>
+            </aside>
+            <div class="hours mt-4"><h4>Hours</h4><ul class="dist"><li>Tuesday – Sunday <b>7 pm – 11:30 pm</b></li><li>Last seating <b>9:30 pm</b></li><li>Monday <b>Closed</b></li></ul></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="sec seasons-s" id="private">
+      <div class="wrap">
+        <div class="row g-5">
+          <div class="col-lg-5" data-reveal><span class="eyb">Private dining & enquiries</span><h2>The library room</h2><p>A private room for up to 14 guests, with a menu designed with the chef. Also for gift vouchers, press and anything else.</p>
+            <div class="row g-3 mt-2"><div class="col-sm-6" data-reveal data-delay="0"><div class="ci"><div class="ic"><i class="bi bi-geo-alt"></i></div><h3>Find us</h3><p>Ground floor, Mill Compound 3<br>Lower Parel, Mumbai 400013</p></div></div><div class="col-sm-6" data-reveal data-delay="1"><div class="ci"><div class="ic"><i class="bi bi-telephone"></i></div><h3>Call</h3><p><a data-site="phone" href="#"></a></p></div></div></div></div>
+          <div class="col-lg-7" data-reveal data-delay="1">
+          <form id="inquiryForm" class="frm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6"><label for="iName">Full name</label><input id="iName" class="form-control" required autocomplete="name"><div class="invalid-feedback">Please enter your name.</div></div>
+              <div class="col-md-6"><label for="iEmail">Email</label><input id="iEmail" type="email" class="form-control" required autocomplete="email"><div class="invalid-feedback">Please enter a valid email.</div></div>
+              <div class="col-md-6"><label for="iPhone">Phone / WhatsApp</label><input id="iPhone" type="tel" class="form-control" autocomplete="tel"></div>
+              <div class="col-md-6"><label for="iTopic">Topic</label><select id="iTopic" class="form-select"><option>Private dining</option><option>Gift voucher</option><option>Large party</option><option>Press</option><option>Something else</option></select></div>
+              <div class="col-12"><label for="iMsg">Message</label><textarea id="iMsg" class="form-control" required minlength="10"></textarea><div class="invalid-feedback">Please write at least 10 characters.</div></div>
+              <div class="col-12"><button class="btn-r gold" type="submit">Send message <i class="bi bi-send"></i></button></div>
+            </div>
+          </form>
+          <div class="thanks" data-success="inquiry" hidden role="status">
+            <div class="ok"><i class="bi bi-chat-heart"></i></div>
+            <h3>Thank you, <span data-out="first"></span>!</h3>
+            <p class="muted">Our restaurant manager will reply within one working day.</p>
+            <button type="button" class="btn-r gold" data-reset>Send another message</button>
+          </div></div>
+        </div>
+      </div>
+    </section>
+    <section class="sec">
+      <div class="wrap"><div class="mapbox" data-map><img src="assets/img/room-dark.jpg" alt="" loading="lazy">
+      <div class="ov" data-map-overlay><h3>Ritu</h3><p class="muted">Mill Compound 3, Lower Parel, Mumbai</p><button type="button" class="btn-r gold" data-load-map><i class="bi bi-geo-alt"></i> Load map</button>
+      <p class="small muted mt-2 mb-0">Loads Google Maps.</p></div></div></div>
+    </section>
+  </main>
+  <div id="ftr"></div>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
